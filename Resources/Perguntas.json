@@ -1,0 +1,3170 @@
+[
+ {
+  "id": "clubs01",
+  "cat": "clubs",
+  "text": {
+   "en": "Which club is based in Santos?",
+   "pt-BR": "Qual clube tem sede em Santos?",
+   "es": "¿Qué club tiene su sede en Santos?",
+   "de": "Welcher Verein kommt aus Santos?",
+   "fr": "Quel club est basé à Santos ?",
+   "it": "Quale club ha sede a Santos?",
+   "ar": "أي نادٍ يتخذ من مدينة سانتوس مقرًا له؟",
+   "zh-Hant": "哪支球會位於桑托斯市？"
+  },
+  "options": {
+   "en": [
+    "Santos",
+    "Flamengo",
+    "Grêmio",
+    "Cruzeiro"
+   ],
+   "pt-BR": [
+    "Santos",
+    "Flamengo",
+    "Grêmio",
+    "Cruzeiro"
+   ],
+   "es": [
+    "Santos",
+    "Flamengo",
+    "Grêmio",
+    "Cruzeiro"
+   ],
+   "de": [
+    "Santos",
+    "Flamengo",
+    "Grêmio",
+    "Cruzeiro"
+   ],
+   "fr": [
+    "Santos",
+    "Flamengo",
+    "Grêmio",
+    "Cruzeiro"
+   ],
+   "it": [
+    "Santos",
+    "Flamengo",
+    "Grêmio",
+    "Cruzeiro"
+   ],
+   "ar": [
+    "سانتوس",
+    "فلامنغو",
+    "غريميو",
+    "كروزيرو"
+   ],
+   "zh-Hant": [
+    "桑托斯",
+    "弗拉門戈",
+    "格雷米奧",
+    "克魯塞羅"
+   ]
+  },
+  "source": "club",
+  "answer": 0
+ },
+ {
+  "id": "clubs02",
+  "cat": "clubs",
+  "text": {
+   "en": "Which city is home to Corinthians?",
+   "pt-BR": "Qual é a cidade do Corinthians?",
+   "es": "¿En qué ciudad está Corinthians?",
+   "de": "In welcher Stadt ist Corinthians zu Hause?",
+   "fr": "Dans quelle ville joue Corinthians ?",
+   "it": "In quale città gioca il Corinthians?",
+   "ar": "في أي مدينة يقع مقر نادي كورينثيانز؟",
+   "zh-Hant": "科林蒂安位於哪座城市？"
+  },
+  "options": {
+   "en": [
+    "São Paulo",
+    "Recife",
+    "Salvador",
+    "Curitiba"
+   ],
+   "pt-BR": [
+    "São Paulo",
+    "Recife",
+    "Salvador",
+    "Curitiba"
+   ],
+   "es": [
+    "São Paulo",
+    "Recife",
+    "Salvador",
+    "Curitiba"
+   ],
+   "de": [
+    "São Paulo",
+    "Recife",
+    "Salvador",
+    "Curitiba"
+   ],
+   "fr": [
+    "São Paulo",
+    "Recife",
+    "Salvador",
+    "Curitiba"
+   ],
+   "it": [
+    "São Paulo",
+    "Recife",
+    "Salvador",
+    "Curitiba"
+   ],
+   "ar": [
+    "ساو باولو",
+    "ريسيفي",
+    "سالفادور",
+    "كوريتيبا"
+   ],
+   "zh-Hant": [
+    "聖保羅",
+    "勒西菲",
+    "薩爾瓦多",
+    "庫里奇巴"
+   ]
+  },
+  "source": "club",
+  "answer": 0
+ },
+ {
+  "id": "clubs03",
+  "cat": "clubs",
+  "text": {
+   "en": "Which city is home to Grêmio?",
+   "pt-BR": "Qual é a cidade do Grêmio?",
+   "es": "¿En qué ciudad está Grêmio?",
+   "de": "In welcher Stadt ist Grêmio zu Hause?",
+   "fr": "Dans quelle ville joue Grêmio ?",
+   "it": "In quale città gioca il Grêmio?",
+   "ar": "في أي مدينة يقع مقر نادي غريميو؟",
+   "zh-Hant": "格雷米奧位於哪座城市？"
+  },
+  "options": {
+   "en": [
+    "Porto Alegre",
+    "São Paulo",
+    "Recife",
+    "Fortaleza"
+   ],
+   "pt-BR": [
+    "Porto Alegre",
+    "São Paulo",
+    "Recife",
+    "Fortaleza"
+   ],
+   "es": [
+    "Porto Alegre",
+    "São Paulo",
+    "Recife",
+    "Fortaleza"
+   ],
+   "de": [
+    "Porto Alegre",
+    "São Paulo",
+    "Recife",
+    "Fortaleza"
+   ],
+   "fr": [
+    "Porto Alegre",
+    "São Paulo",
+    "Recife",
+    "Fortaleza"
+   ],
+   "it": [
+    "Porto Alegre",
+    "São Paulo",
+    "Recife",
+    "Fortaleza"
+   ],
+   "ar": [
+    "بورتو أليغري",
+    "ساو باولو",
+    "ريسيفي",
+    "فورتاليزا"
+   ],
+   "zh-Hant": [
+    "阿雷格里港",
+    "聖保羅",
+    "勒西菲",
+    "福塔萊薩"
+   ]
+  },
+  "source": "club",
+  "answer": 0
+ },
+ {
+  "id": "clubs04",
+  "cat": "clubs",
+  "text": {
+   "en": "Which city is home to Cruzeiro?",
+   "pt-BR": "Qual é a cidade do Cruzeiro?",
+   "es": "¿En qué ciudad está Cruzeiro?",
+   "de": "In welcher Stadt ist Cruzeiro zu Hause?",
+   "fr": "Dans quelle ville joue Cruzeiro ?",
+   "it": "In quale città gioca il Cruzeiro?",
+   "ar": "في أي مدينة يقع مقر نادي كروزيرو؟",
+   "zh-Hant": "克魯塞羅位於哪座城市？"
+  },
+  "options": {
+   "en": [
+    "Belo Horizonte",
+    "Salvador",
+    "Santos",
+    "Curitiba"
+   ],
+   "pt-BR": [
+    "Belo Horizonte",
+    "Salvador",
+    "Santos",
+    "Curitiba"
+   ],
+   "es": [
+    "Belo Horizonte",
+    "Salvador",
+    "Santos",
+    "Curitiba"
+   ],
+   "de": [
+    "Belo Horizonte",
+    "Salvador",
+    "Santos",
+    "Curitiba"
+   ],
+   "fr": [
+    "Belo Horizonte",
+    "Salvador",
+    "Santos",
+    "Curitiba"
+   ],
+   "it": [
+    "Belo Horizonte",
+    "Salvador",
+    "Santos",
+    "Curitiba"
+   ],
+   "ar": [
+    "بيلو هوريزونتي",
+    "سالفادور",
+    "سانتوس",
+    "كوريتيبا"
+   ],
+   "zh-Hant": [
+    "貝洛奧里藏特",
+    "薩爾瓦多",
+    "桑托斯",
+    "庫里奇巴"
+   ]
+  },
+  "source": "club",
+  "answer": 0
+ },
+ {
+  "id": "clubs05",
+  "cat": "clubs",
+  "text": {
+   "en": "Which city is home to Bahia?",
+   "pt-BR": "Qual é a cidade do Bahia?",
+   "es": "¿En qué ciudad está Bahia?",
+   "de": "In welcher Stadt ist Bahia zu Hause?",
+   "fr": "Dans quelle ville joue Bahia ?",
+   "it": "In quale città gioca il Bahia?",
+   "ar": "في أي مدينة يقع مقر نادي باهيا؟",
+   "zh-Hant": "巴伊亞位於哪座城市？"
+  },
+  "options": {
+   "en": [
+    "Salvador",
+    "Manaus",
+    "Recife",
+    "Goiânia"
+   ],
+   "pt-BR": [
+    "Salvador",
+    "Manaus",
+    "Recife",
+    "Goiânia"
+   ],
+   "es": [
+    "Salvador",
+    "Manaus",
+    "Recife",
+    "Goiânia"
+   ],
+   "de": [
+    "Salvador",
+    "Manaus",
+    "Recife",
+    "Goiânia"
+   ],
+   "fr": [
+    "Salvador",
+    "Manaus",
+    "Recife",
+    "Goiânia"
+   ],
+   "it": [
+    "Salvador",
+    "Manaus",
+    "Recife",
+    "Goiânia"
+   ],
+   "ar": [
+    "سالفادور",
+    "ماناوس",
+    "ريسيفي",
+    "غويانيا"
+   ],
+   "zh-Hant": [
+    "薩爾瓦多",
+    "瑪瑙斯",
+    "勒西菲",
+    "戈亞尼亞"
+   ]
+  },
+  "source": "club",
+  "answer": 0
+ },
+ {
+  "id": "clubs06",
+  "cat": "clubs",
+  "text": {
+   "en": "Which club is associated with Vila Belmiro?",
+   "pt-BR": "Qual clube é ligado à Vila Belmiro?",
+   "es": "¿Qué club está asociado a Vila Belmiro?",
+   "de": "Welcher Verein ist mit Vila Belmiro verbunden?",
+   "fr": "Quel club est associé à Vila Belmiro ?",
+   "it": "Quale club è legato a Vila Belmiro?",
+   "ar": "أي نادٍ يشتهر بملعب فيلا بيلميرو؟",
+   "zh-Hant": "哪支球會以維拉貝爾米羅球場為主場？"
+  },
+  "options": {
+   "en": [
+    "Santos",
+    "Botafogo",
+    "Vasco da Gama",
+    "Grêmio"
+   ],
+   "pt-BR": [
+    "Santos",
+    "Botafogo",
+    "Vasco da Gama",
+    "Grêmio"
+   ],
+   "es": [
+    "Santos",
+    "Botafogo",
+    "Vasco da Gama",
+    "Grêmio"
+   ],
+   "de": [
+    "Santos",
+    "Botafogo",
+    "Vasco da Gama",
+    "Grêmio"
+   ],
+   "fr": [
+    "Santos",
+    "Botafogo",
+    "Vasco da Gama",
+    "Grêmio"
+   ],
+   "it": [
+    "Santos",
+    "Botafogo",
+    "Vasco da Gama",
+    "Grêmio"
+   ],
+   "ar": [
+    "سانتوس",
+    "بوتافوغو",
+    "فاسكو دا غاما",
+    "غريميو"
+   ],
+   "zh-Hant": [
+    "桑托斯",
+    "博塔弗戈",
+    "瓦斯科達伽馬",
+    "格雷米奧"
+   ]
+  },
+  "source": "club",
+  "answer": 0
+ },
+ {
+  "id": "clubs07",
+  "cat": "clubs",
+  "text": {
+   "en": "Which club is associated with Morumbi?",
+   "pt-BR": "Qual clube é ligado ao Morumbi?",
+   "es": "¿Qué club está asociado al Morumbi?",
+   "de": "Welcher Verein ist mit dem Morumbi verbunden?",
+   "fr": "Quel club est associé au Morumbi ?",
+   "it": "Quale club è legato al Morumbi?",
+   "ar": "أي نادٍ يشتهر بملعب مورومبي؟",
+   "zh-Hant": "哪支球會以莫倫比球場為主場？"
+  },
+  "options": {
+   "en": [
+    "São Paulo",
+    "Fluminense",
+    "Santos",
+    "Bahia"
+   ],
+   "pt-BR": [
+    "São Paulo",
+    "Fluminense",
+    "Santos",
+    "Bahia"
+   ],
+   "es": [
+    "São Paulo",
+    "Fluminense",
+    "Santos",
+    "Bahia"
+   ],
+   "de": [
+    "São Paulo",
+    "Fluminense",
+    "Santos",
+    "Bahia"
+   ],
+   "fr": [
+    "São Paulo",
+    "Fluminense",
+    "Santos",
+    "Bahia"
+   ],
+   "it": [
+    "São Paulo",
+    "Fluminense",
+    "Santos",
+    "Bahia"
+   ],
+   "ar": [
+    "ساو باولو",
+    "فلومينينسي",
+    "سانتوس",
+    "باهيا"
+   ],
+   "zh-Hant": [
+    "聖保羅",
+    "弗魯米嫩塞",
+    "桑托斯",
+    "巴伊亞"
+   ]
+  },
+  "source": "club",
+  "answer": 0
+ },
+ {
+  "id": "clubs08",
+  "cat": "clubs",
+  "text": {
+   "en": "Which club is associated with São Januário?",
+   "pt-BR": "Qual clube é ligado a São Januário?",
+   "es": "¿Qué club está asociado a São Januário?",
+   "de": "Welcher Verein ist mit São Januário verbunden?",
+   "fr": "Quel club est associé à São Januário ?",
+   "it": "Quale club è legato a São Januário?",
+   "ar": "أي نادٍ يشتهر بملعب ساو جانواريو؟",
+   "zh-Hant": "哪支球會以聖雅努阿里奧球場為主場？"
+  },
+  "options": {
+   "en": [
+    "Vasco da Gama",
+    "Palmeiras",
+    "Corinthians",
+    "Cruzeiro"
+   ],
+   "pt-BR": [
+    "Vasco da Gama",
+    "Palmeiras",
+    "Corinthians",
+    "Cruzeiro"
+   ],
+   "es": [
+    "Vasco da Gama",
+    "Palmeiras",
+    "Corinthians",
+    "Cruzeiro"
+   ],
+   "de": [
+    "Vasco da Gama",
+    "Palmeiras",
+    "Corinthians",
+    "Cruzeiro"
+   ],
+   "fr": [
+    "Vasco da Gama",
+    "Palmeiras",
+    "Corinthians",
+    "Cruzeiro"
+   ],
+   "it": [
+    "Vasco da Gama",
+    "Palmeiras",
+    "Corinthians",
+    "Cruzeiro"
+   ],
+   "ar": [
+    "فاسكو دا غاما",
+    "بالميراس",
+    "كورينثيانز",
+    "كروزيرو"
+   ],
+   "zh-Hant": [
+    "瓦斯科達伽馬",
+    "帕爾梅拉斯",
+    "科林蒂安",
+    "克魯塞羅"
+   ]
+  },
+  "source": "club",
+  "answer": 0
+ },
+ {
+  "id": "clubs09",
+  "cat": "clubs",
+  "text": {
+   "en": "Which club won the 1959 Taça Brasil?",
+   "pt-BR": "Quem venceu a Taça Brasil de 1959?",
+   "es": "¿Quién ganó la Taça Brasil de 1959?",
+   "de": "Wer gewann die Taça Brasil 1959?",
+   "fr": "Qui a remporté la Taça Brasil 1959 ?",
+   "it": "Chi vinse la Taça Brasil del 1959?",
+   "ar": "أي نادٍ فاز ببطولة تاسا برازيل عام ١٩٥٩؟",
+   "zh-Hant": "哪支球會贏得了 1959 年巴西盃（Taça Brasil）？"
+  },
+  "options": {
+   "en": [
+    "Bahia",
+    "Santos",
+    "Flamengo",
+    "Grêmio"
+   ],
+   "pt-BR": [
+    "Bahia",
+    "Santos",
+    "Flamengo",
+    "Grêmio"
+   ],
+   "es": [
+    "Bahia",
+    "Santos",
+    "Flamengo",
+    "Grêmio"
+   ],
+   "de": [
+    "Bahia",
+    "Santos",
+    "Flamengo",
+    "Grêmio"
+   ],
+   "fr": [
+    "Bahia",
+    "Santos",
+    "Flamengo",
+    "Grêmio"
+   ],
+   "it": [
+    "Bahia",
+    "Santos",
+    "Flamengo",
+    "Grêmio"
+   ],
+   "ar": [
+    "باهيا",
+    "سانتوس",
+    "فلامنغو",
+    "غريميو"
+   ],
+   "zh-Hant": [
+    "巴伊亞",
+    "桑托斯",
+    "弗拉門戈",
+    "格雷米奧"
+   ]
+  },
+  "source": "cbf",
+  "answer": 0
+ },
+ {
+  "id": "clubs10",
+  "cat": "clubs",
+  "text": {
+   "en": "Which club won the 1971 national championship?",
+   "pt-BR": "Quem venceu o campeonato nacional de 1971?",
+   "es": "¿Quién ganó el campeonato nacional de 1971?",
+   "de": "Wer gewann die nationale Meisterschaft 1971?",
+   "fr": "Qui a remporté le championnat national de 1971 ?",
+   "it": "Chi vinse il campionato nazionale del 1971?",
+   "ar": "أي نادٍ فاز بالبطولة الوطنية البرازيلية عام ١٩٧١؟",
+   "zh-Hant": "哪支球會贏得了 1971 年巴西全國聯賽冠軍？"
+  },
+  "options": {
+   "en": [
+    "Atlético Mineiro",
+    "Cruzeiro",
+    "Palmeiras",
+    "Santos"
+   ],
+   "pt-BR": [
+    "Atlético Mineiro",
+    "Cruzeiro",
+    "Palmeiras",
+    "Santos"
+   ],
+   "es": [
+    "Atlético Mineiro",
+    "Cruzeiro",
+    "Palmeiras",
+    "Santos"
+   ],
+   "de": [
+    "Atlético Mineiro",
+    "Cruzeiro",
+    "Palmeiras",
+    "Santos"
+   ],
+   "fr": [
+    "Atlético Mineiro",
+    "Cruzeiro",
+    "Palmeiras",
+    "Santos"
+   ],
+   "it": [
+    "Atlético Mineiro",
+    "Cruzeiro",
+    "Palmeiras",
+    "Santos"
+   ],
+   "ar": [
+    "أتلتيكو مينيرو",
+    "كروزيرو",
+    "بالميراس",
+    "سانتوس"
+   ],
+   "zh-Hant": [
+    "米內羅競技",
+    "克魯塞羅",
+    "帕爾梅拉斯",
+    "桑托斯"
+   ]
+  },
+  "source": "cbf",
+  "answer": 0
+ },
+ {
+  "id": "clubs11",
+  "cat": "clubs",
+  "text": {
+   "en": "In which year was Palmeiras founded?",
+   "pt-BR": "Em que ano o Palmeiras foi fundado?",
+   "es": "¿En qué año se fundó Palmeiras?",
+   "de": "In welchem Jahr wurde Palmeiras gegründet?",
+   "fr": "En quelle année Palmeiras a-t-il été fondé ?",
+   "it": "In quale anno fu fondato il Palmeiras?",
+   "ar": "في أي عام تأسّس نادي بالميراس؟",
+   "zh-Hant": "帕爾梅拉斯成立於哪一年？"
+  },
+  "options": {
+   "en": [
+    "1914",
+    "1900",
+    "1930",
+    "1950"
+   ],
+   "pt-BR": [
+    "1914",
+    "1900",
+    "1930",
+    "1950"
+   ],
+   "es": [
+    "1914",
+    "1900",
+    "1930",
+    "1950"
+   ],
+   "de": [
+    "1914",
+    "1900",
+    "1930",
+    "1950"
+   ],
+   "fr": [
+    "1914",
+    "1900",
+    "1930",
+    "1950"
+   ],
+   "it": [
+    "1914",
+    "1900",
+    "1930",
+    "1950"
+   ],
+   "ar": [
+    "١٩١٤",
+    "١٩٠٠",
+    "١٩٣٠",
+    "١٩٥٠"
+   ],
+   "zh-Hant": [
+    "1914",
+    "1900",
+    "1930",
+    "1950"
+   ]
+  },
+  "source": "club",
+  "answer": 0
+ },
+ {
+  "id": "clubs12",
+  "cat": "clubs",
+  "text": {
+   "en": "In which year was Corinthians founded?",
+   "pt-BR": "Em que ano o Corinthians foi fundado?",
+   "es": "¿En qué año se fundó Corinthians?",
+   "de": "In welchem Jahr wurde Corinthians gegründet?",
+   "fr": "En quelle année Corinthians a-t-il été fondé ?",
+   "it": "In quale anno fu fondato il Corinthians?",
+   "ar": "في أي عام تأسّس نادي كورينثيانز؟",
+   "zh-Hant": "科林蒂安成立於哪一年？"
+  },
+  "options": {
+   "en": [
+    "1910",
+    "1922",
+    "1890",
+    "1945"
+   ],
+   "pt-BR": [
+    "1910",
+    "1922",
+    "1890",
+    "1945"
+   ],
+   "es": [
+    "1910",
+    "1922",
+    "1890",
+    "1945"
+   ],
+   "de": [
+    "1910",
+    "1922",
+    "1890",
+    "1945"
+   ],
+   "fr": [
+    "1910",
+    "1922",
+    "1890",
+    "1945"
+   ],
+   "it": [
+    "1910",
+    "1922",
+    "1890",
+    "1945"
+   ],
+   "ar": [
+    "١٩١٠",
+    "١٩٢٢",
+    "١٨٩٠",
+    "١٩٤٥"
+   ],
+   "zh-Hant": [
+    "1910",
+    "1922",
+    "1890",
+    "1945"
+   ]
+  },
+  "source": "club",
+  "answer": 0
+ },
+ {
+  "id": "national01",
+  "cat": "national",
+  "text": {
+   "en": "When did Brazil win its first men’s World Cup?",
+   "pt-BR": "Quando o Brasil ganhou sua primeira Copa masculina?",
+   "es": "¿Cuándo ganó Brasil su primer Mundial masculino?",
+   "de": "Wann gewann Brasilien seine erste Männer-WM?",
+   "fr": "Quand le Brésil a-t-il gagné sa première Coupe du monde masculine ?",
+   "it": "Quando vinse il Brasile il suo primo Mondiale maschile?",
+   "ar": "متى فازت البرازيل بأول كأس عالم للرجال؟",
+   "zh-Hant": "巴西在哪一年首度奪得男子世界盃冠軍？"
+  },
+  "options": {
+   "en": [
+    "1958",
+    "1962",
+    "1970",
+    "1950"
+   ],
+   "pt-BR": [
+    "1958",
+    "1962",
+    "1970",
+    "1950"
+   ],
+   "es": [
+    "1958",
+    "1962",
+    "1970",
+    "1950"
+   ],
+   "de": [
+    "1958",
+    "1962",
+    "1970",
+    "1950"
+   ],
+   "fr": [
+    "1958",
+    "1962",
+    "1970",
+    "1950"
+   ],
+   "it": [
+    "1958",
+    "1962",
+    "1970",
+    "1950"
+   ],
+   "ar": [
+    "١٩٥٨",
+    "١٩٦٢",
+    "١٩٧٠",
+    "١٩٥٠"
+   ],
+   "zh-Hant": [
+    "1958",
+    "1962",
+    "1970",
+    "1950"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "national02",
+  "cat": "national",
+  "text": {
+   "en": "Who faced Brazil in the 2002 men’s World Cup final?",
+   "pt-BR": "Quem enfrentou o Brasil na final masculina de 2002?",
+   "es": "¿Quién se enfrentó a Brasil en la final masculina de 2002?",
+   "de": "Wer spielte gegen Brasilien im Männer-WM-Finale 2002?",
+   "fr": "Qui affrontait le Brésil en finale masculine en 2002 ?",
+   "it": "Chi affrontò il Brasile nella finale maschile del 2002?",
+   "ar": "من واجه البرازيل في نهائي كأس العالم للرجال عام ٢٠٠٢؟",
+   "zh-Hant": "哪支球隊在 2002 年男子世界盃決賽迎戰巴西？"
+  },
+  "options": {
+   "en": [
+    "Germany",
+    "Italy",
+    "France",
+    "Spain"
+   ],
+   "pt-BR": [
+    "Alemanha",
+    "Itália",
+    "França",
+    "Espanha"
+   ],
+   "es": [
+    "Alemania",
+    "Italia",
+    "Francia",
+    "España"
+   ],
+   "de": [
+    "Deutschland",
+    "Italien",
+    "Frankreich",
+    "Spanien"
+   ],
+   "fr": [
+    "Allemagne",
+    "Italie",
+    "France",
+    "Espagne"
+   ],
+   "it": [
+    "Germania",
+    "Italia",
+    "Francia",
+    "Spagna"
+   ],
+   "ar": [
+    "ألمانيا",
+    "إيطاليا",
+    "فرنسا",
+    "إسبانيا"
+   ],
+   "zh-Hant": [
+    "德國",
+    "義大利",
+    "法國",
+    "西班牙"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "national03",
+  "cat": "national",
+  "text": {
+   "en": "Who captained Brazil in the 1970 men’s final?",
+   "pt-BR": "Quem foi o capitão do Brasil na final masculina de 1970?",
+   "es": "¿Quién fue el capitán de Brasil en la final masculina de 1970?",
+   "de": "Wer war Brasiliens Kapitän im Männerfinale 1970?",
+   "fr": "Qui était capitaine du Brésil en finale masculine en 1970 ?",
+   "it": "Chi era il capitano del Brasile nella finale maschile del 1970?",
+   "ar": "من حمل شارة قيادة البرازيل في نهائي كأس العالم للرجال عام ١٩٧٠؟",
+   "zh-Hant": "誰在 1970 年男子世界盃決賽擔任巴西隊長？"
+  },
+  "options": {
+   "en": [
+    "Carlos Alberto",
+    "Dunga",
+    "Cafu",
+    "Sócrates"
+   ],
+   "pt-BR": [
+    "Carlos Alberto",
+    "Dunga",
+    "Cafu",
+    "Sócrates"
+   ],
+   "es": [
+    "Carlos Alberto",
+    "Dunga",
+    "Cafu",
+    "Sócrates"
+   ],
+   "de": [
+    "Carlos Alberto",
+    "Dunga",
+    "Cafu",
+    "Sócrates"
+   ],
+   "fr": [
+    "Carlos Alberto",
+    "Dunga",
+    "Cafu",
+    "Sócrates"
+   ],
+   "it": [
+    "Carlos Alberto",
+    "Dunga",
+    "Cafu",
+    "Sócrates"
+   ],
+   "ar": [
+    "كارلوس ألبرتو",
+    "دونغا",
+    "كافو",
+    "سقراط"
+   ],
+   "zh-Hant": [
+    "卡洛斯·阿爾貝托",
+    "鄧加",
+    "卡富",
+    "蘇格拉底"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "national04",
+  "cat": "national",
+  "text": {
+   "en": "Who captained Brazil in the 1994 men’s final?",
+   "pt-BR": "Quem foi o capitão do Brasil na final masculina de 1994?",
+   "es": "¿Quién fue el capitán de Brasil en la final masculina de 1994?",
+   "de": "Wer war Brasiliens Kapitän im Männerfinale 1994?",
+   "fr": "Qui était capitaine du Brésil en finale masculine en 1994 ?",
+   "it": "Chi era il capitano del Brasile nella finale maschile del 1994?",
+   "ar": "من حمل شارة قيادة البرازيل في نهائي كأس العالم للرجال عام ١٩٩٤؟",
+   "zh-Hant": "誰在 1994 年男子世界盃決賽擔任巴西隊長？"
+  },
+  "options": {
+   "en": [
+    "Dunga",
+    "Cafu",
+    "Zico",
+    "Garrincha"
+   ],
+   "pt-BR": [
+    "Dunga",
+    "Cafu",
+    "Zico",
+    "Garrincha"
+   ],
+   "es": [
+    "Dunga",
+    "Cafu",
+    "Zico",
+    "Garrincha"
+   ],
+   "de": [
+    "Dunga",
+    "Cafu",
+    "Zico",
+    "Garrincha"
+   ],
+   "fr": [
+    "Dunga",
+    "Cafu",
+    "Zico",
+    "Garrincha"
+   ],
+   "it": [
+    "Dunga",
+    "Cafu",
+    "Zico",
+    "Garrincha"
+   ],
+   "ar": [
+    "دونغا",
+    "كافو",
+    "زيكو",
+    "غارينشا"
+   ],
+   "zh-Hant": [
+    "鄧加",
+    "卡富",
+    "濟科",
+    "加林查"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "national05",
+  "cat": "national",
+  "text": {
+   "en": "Who captained Brazil in the 2002 men’s final?",
+   "pt-BR": "Quem foi o capitão do Brasil na final masculina de 2002?",
+   "es": "¿Quién fue el capitán de Brasil en la final masculina de 2002?",
+   "de": "Wer war Brasiliens Kapitän im Männerfinale 2002?",
+   "fr": "Qui était capitaine du Brésil en finale masculine en 2002 ?",
+   "it": "Chi era il capitano del Brasile nella finale maschile del 2002?",
+   "ar": "من حمل شارة قيادة البرازيل في نهائي كأس العالم للرجال عام ٢٠٠٢؟",
+   "zh-Hant": "誰在 2002 年男子世界盃決賽擔任巴西隊長？"
+  },
+  "options": {
+   "en": [
+    "Cafu",
+    "Dunga",
+    "Rivaldo",
+    "Kaká"
+   ],
+   "pt-BR": [
+    "Cafu",
+    "Dunga",
+    "Rivaldo",
+    "Kaká"
+   ],
+   "es": [
+    "Cafu",
+    "Dunga",
+    "Rivaldo",
+    "Kaká"
+   ],
+   "de": [
+    "Cafu",
+    "Dunga",
+    "Rivaldo",
+    "Kaká"
+   ],
+   "fr": [
+    "Cafu",
+    "Dunga",
+    "Rivaldo",
+    "Kaká"
+   ],
+   "it": [
+    "Cafu",
+    "Dunga",
+    "Rivaldo",
+    "Kaká"
+   ],
+   "ar": [
+    "كافو",
+    "دونغا",
+    "ريفالدو",
+    "كاكا"
+   ],
+   "zh-Hant": [
+    "卡富",
+    "鄧加",
+    "里瓦爾多",
+    "卡卡"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "national06",
+  "cat": "national",
+  "text": {
+   "en": "How many goals did Brazil score in the 2002 men’s final?",
+   "pt-BR": "Quantos gols o Brasil marcou na final masculina de 2002?",
+   "es": "¿Cuántos goles marcó Brasil en la final masculina de 2002?",
+   "de": "Wie viele Tore erzielte Brasilien im Männerfinale 2002?",
+   "fr": "Combien de buts le Brésil a-t-il marqués en finale masculine en 2002 ?",
+   "it": "Quanti gol segnò il Brasile nella finale maschile del 2002?",
+   "ar": "كم هدفًا سجّلت البرازيل في نهائي كأس العالم للرجال عام ٢٠٠٢؟",
+   "zh-Hant": "巴西在 2002 年男子世界盃決賽攻入幾球？"
+  },
+  "options": {
+   "en": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "pt-BR": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "es": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "de": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "fr": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "it": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "ar": [
+    "٢",
+    "١",
+    "٣",
+    "٤"
+   ],
+   "zh-Hant": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "national07",
+  "cat": "national",
+  "text": {
+   "en": "Who scored Brazil’s goals in the 2002 men’s final?",
+   "pt-BR": "Quem marcou os gols do Brasil na final masculina de 2002?",
+   "es": "¿Quién marcó los goles de Brasil en la final masculina de 2002?",
+   "de": "Wer schoss Brasiliens Tore im Männerfinale 2002?",
+   "fr": "Qui a marqué les buts du Brésil en finale masculine en 2002 ?",
+   "it": "Chi segnò i gol del Brasile nella finale maschile del 2002?",
+   "ar": "من سجّل أهداف البرازيل في نهائي كأس العالم للرجال عام ٢٠٠٢؟",
+   "zh-Hant": "誰為巴西攻入了 2002 年男子世界盃決賽的全部進球？"
+  },
+  "options": {
+   "en": [
+    "Ronaldo",
+    "Ronaldinho",
+    "Rivaldo",
+    "Cafu"
+   ],
+   "pt-BR": [
+    "Ronaldo",
+    "Ronaldinho",
+    "Rivaldo",
+    "Cafu"
+   ],
+   "es": [
+    "Ronaldo",
+    "Ronaldinho",
+    "Rivaldo",
+    "Cafu"
+   ],
+   "de": [
+    "Ronaldo",
+    "Ronaldinho",
+    "Rivaldo",
+    "Cafu"
+   ],
+   "fr": [
+    "Ronaldo",
+    "Ronaldinho",
+    "Rivaldo",
+    "Cafu"
+   ],
+   "it": [
+    "Ronaldo",
+    "Ronaldinho",
+    "Rivaldo",
+    "Cafu"
+   ],
+   "ar": [
+    "رونالدو",
+    "رونالدينيو",
+    "ريفالدو",
+    "كافو"
+   ],
+   "zh-Hant": [
+    "羅納度",
+    "羅納迪尼奧",
+    "里瓦爾多",
+    "卡富"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "national08",
+  "cat": "national",
+  "text": {
+   "en": "Which country hosted the 1970 men’s World Cup?",
+   "pt-BR": "Qual país sediou a Copa masculina de 1970?",
+   "es": "¿Qué país organizó el Mundial masculino de 1970?",
+   "de": "Welches Land war Gastgeber der Männer-WM 1970?",
+   "fr": "Quel pays a accueilli la Coupe du monde masculine 1970 ?",
+   "it": "Quale paese ospitò il Mondiale maschile del 1970?",
+   "ar": "أي دولة استضافت كأس العالم للرجال عام ١٩٧٠؟",
+   "zh-Hant": "哪個國家主辦了 1970 年男子世界盃？"
+  },
+  "options": {
+   "en": [
+    "Mexico",
+    "Brazil",
+    "Chile",
+    "Argentina"
+   ],
+   "pt-BR": [
+    "México",
+    "Brasil",
+    "Chile",
+    "Argentina"
+   ],
+   "es": [
+    "México",
+    "Brasil",
+    "Chile",
+    "Argentina"
+   ],
+   "de": [
+    "Mexiko",
+    "Brasilien",
+    "Chile",
+    "Argentina"
+   ],
+   "fr": [
+    "Mexique",
+    "Brésil",
+    "Chili",
+    "Argentina"
+   ],
+   "it": [
+    "Messico",
+    "Brasile",
+    "Cile",
+    "Argentina"
+   ],
+   "ar": [
+    "المكسيك",
+    "البرازيل",
+    "تشيلي",
+    "الأرجنتين"
+   ],
+   "zh-Hant": [
+    "墨西哥",
+    "巴西",
+    "智利",
+    "阿根廷"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "national09",
+  "cat": "national",
+  "text": {
+   "en": "Who faced Brazil in the 1970 men’s final?",
+   "pt-BR": "Quem enfrentou o Brasil na final masculina de 1970?",
+   "es": "¿Quién se enfrentó a Brasil en la final masculina de 1970?",
+   "de": "Wer spielte gegen Brasilien im Männerfinale 1970?",
+   "fr": "Qui affrontait le Brésil en finale masculine en 1970 ?",
+   "it": "Chi affrontò il Brasile nella finale maschile del 1970?",
+   "ar": "من واجه البرازيل في نهائي كأس العالم للرجال عام ١٩٧٠؟",
+   "zh-Hant": "哪支球隊在 1970 年男子世界盃決賽迎戰巴西？"
+  },
+  "options": {
+   "en": [
+    "Italy",
+    "Germany",
+    "France",
+    "Argentina"
+   ],
+   "pt-BR": [
+    "Itália",
+    "Alemanha",
+    "França",
+    "Argentina"
+   ],
+   "es": [
+    "Italia",
+    "Alemania",
+    "Francia",
+    "Argentina"
+   ],
+   "de": [
+    "Italien",
+    "Deutschland",
+    "Frankreich",
+    "Argentina"
+   ],
+   "fr": [
+    "Italie",
+    "Allemagne",
+    "France",
+    "Argentina"
+   ],
+   "it": [
+    "Italia",
+    "Germania",
+    "Francia",
+    "Argentina"
+   ],
+   "ar": [
+    "إيطاليا",
+    "ألمانيا",
+    "فرنسا",
+    "الأرجنتين"
+   ],
+   "zh-Hant": [
+    "義大利",
+    "德國",
+    "法國",
+    "阿根廷"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "national10",
+  "cat": "national",
+  "text": {
+   "en": "Which stadium hosted the 1950 men’s final-stage Brazil–Uruguay match?",
+   "pt-BR": "Qual estádio recebeu Brasil–Uruguai na fase final masculina de 1950?",
+   "es": "¿Qué estadio albergó el Brasil–Uruguay de la fase final masculina de 1950?",
+   "de": "In welchem Stadion fand Brasilien–Uruguay in der Männer-Endrunde 1950 statt?",
+   "fr": "Quel stade accueillait Brésil–Uruguay au tour final masculin de 1950 ?",
+   "it": "Quale stadio ospitò Brasile–Uruguay nella fase finale maschile del 1950?",
+   "ar": "في أي ملعب التقت البرازيل وأوروغواي في الدور النهائي لكأس العالم للرجال عام ١٩٥٠؟",
+   "zh-Hant": "1950 年男子世界盃決賽圈，巴西與烏拉圭在哪座球場交手？"
+  },
+  "options": {
+   "en": [
+    "Maracanã",
+    "Morumbi",
+    "Mineirão",
+    "Pacaembu"
+   ],
+   "pt-BR": [
+    "Maracanã",
+    "Morumbi",
+    "Mineirão",
+    "Pacaembu"
+   ],
+   "es": [
+    "Maracanã",
+    "Morumbi",
+    "Mineirão",
+    "Pacaembu"
+   ],
+   "de": [
+    "Maracanã",
+    "Morumbi",
+    "Mineirão",
+    "Pacaembu"
+   ],
+   "fr": [
+    "Maracanã",
+    "Morumbi",
+    "Mineirão",
+    "Pacaembu"
+   ],
+   "it": [
+    "Maracanã",
+    "Morumbi",
+    "Mineirão",
+    "Pacaembu"
+   ],
+   "ar": [
+    "ماراكانا",
+    "مورومبي",
+    "مينيراو",
+    "باكايمبو"
+   ],
+   "zh-Hant": [
+    "馬拉卡納球場",
+    "莫倫比球場",
+    "米內羅球場",
+    "帕卡恩布球場"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "national11",
+  "cat": "national",
+  "text": {
+   "en": "Who coached Brazil to the 2002 men’s title?",
+   "pt-BR": "Quem treinou o Brasil no título masculino de 2002?",
+   "es": "¿Quién entrenó a Brasil en el título masculino de 2002?",
+   "de": "Wer trainierte Brasilien beim Männer-WM-Titel 2002?",
+   "fr": "Qui entraînait le Brésil lors du titre masculin de 2002 ?",
+   "it": "Chi allenò il Brasile al titolo maschile del 2002?",
+   "ar": "من درّب البرازيل عندما فازت بكأس العالم للرجال عام ٢٠٠٢؟",
+   "zh-Hant": "哪位教練帶領巴西贏得 2002 年男子世界盃冠軍？"
+  },
+  "options": {
+   "en": [
+    "Luiz Felipe Scolari",
+    "Telê Santana",
+    "Dunga",
+    "Tite"
+   ],
+   "pt-BR": [
+    "Luiz Felipe Scolari",
+    "Telê Santana",
+    "Dunga",
+    "Tite"
+   ],
+   "es": [
+    "Luiz Felipe Scolari",
+    "Telê Santana",
+    "Dunga",
+    "Tite"
+   ],
+   "de": [
+    "Luiz Felipe Scolari",
+    "Telê Santana",
+    "Dunga",
+    "Tite"
+   ],
+   "fr": [
+    "Luiz Felipe Scolari",
+    "Telê Santana",
+    "Dunga",
+    "Tite"
+   ],
+   "it": [
+    "Luiz Felipe Scolari",
+    "Telê Santana",
+    "Dunga",
+    "Tite"
+   ],
+   "ar": [
+    "لويز فيليبي سكولاري",
+    "تيلي سانتانا",
+    "دونغا",
+    "تيتي"
+   ],
+   "zh-Hant": [
+    "路易斯·費利佩·斯科拉里",
+    "特萊·桑塔納",
+    "鄧加",
+    "蒂特"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "national12",
+  "cat": "national",
+  "text": {
+   "en": "In which year did Brazil win its third men’s World Cup?",
+   "pt-BR": "Em que ano o Brasil ganhou sua terceira Copa masculina?",
+   "es": "¿En qué año ganó Brasil su tercer Mundial masculino?",
+   "de": "In welchem Jahr gewann Brasilien seine dritte Männer-WM?",
+   "fr": "En quelle année le Brésil a-t-il gagné son troisième titre mondial masculin ?",
+   "it": "In quale anno vinse il Brasile il suo terzo Mondiale maschile?",
+   "ar": "في أي عام فازت البرازيل بكأس العالم للرجال للمرة الثالثة؟",
+   "zh-Hant": "巴西在哪一年第三度奪得男子世界盃冠軍？"
+  },
+  "options": {
+   "en": [
+    "1970",
+    "1962",
+    "1994",
+    "2002"
+   ],
+   "pt-BR": [
+    "1970",
+    "1962",
+    "1994",
+    "2002"
+   ],
+   "es": [
+    "1970",
+    "1962",
+    "1994",
+    "2002"
+   ],
+   "de": [
+    "1970",
+    "1962",
+    "1994",
+    "2002"
+   ],
+   "fr": [
+    "1970",
+    "1962",
+    "1994",
+    "2002"
+   ],
+   "it": [
+    "1970",
+    "1962",
+    "1994",
+    "2002"
+   ],
+   "ar": [
+    "١٩٧٠",
+    "١٩٦٢",
+    "١٩٩٤",
+    "٢٠٠٢"
+   ],
+   "zh-Hant": [
+    "1970",
+    "1962",
+    "1994",
+    "2002"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "legends01",
+  "cat": "legends",
+  "text": {
+   "en": "Which player was born Edson Arantes do Nascimento?",
+   "pt-BR": "Quem nasceu Edson Arantes do Nascimento?",
+   "es": "¿Quién nació como Edson Arantes do Nascimento?",
+   "de": "Wer hieß mit Geburtsnamen Edson Arantes do Nascimento?",
+   "fr": "Qui est né sous le nom d’Edson Arantes do Nascimento ?",
+   "it": "Chi nacque con il nome Edson Arantes do Nascimento?",
+   "ar": "أي لاعب وُلد باسم إدسون أرانتيس دو ناسيمنتو؟",
+   "zh-Hant": "哪位球員的本名是艾德森·阿蘭特斯·多·納西門托？"
+  },
+  "options": {
+   "en": [
+    "Pelé",
+    "Zico",
+    "Garrincha",
+    "Romário"
+   ],
+   "pt-BR": [
+    "Pelé",
+    "Zico",
+    "Garrincha",
+    "Romário"
+   ],
+   "es": [
+    "Pelé",
+    "Zico",
+    "Garrincha",
+    "Romário"
+   ],
+   "de": [
+    "Pelé",
+    "Zico",
+    "Garrincha",
+    "Romário"
+   ],
+   "fr": [
+    "Pelé",
+    "Zico",
+    "Garrincha",
+    "Romário"
+   ],
+   "it": [
+    "Pelé",
+    "Zico",
+    "Garrincha",
+    "Romário"
+   ],
+   "ar": [
+    "بيليه",
+    "زيكو",
+    "غارينشا",
+    "روماريو"
+   ],
+   "zh-Hant": [
+    "比利",
+    "濟科",
+    "加林查",
+    "羅馬里奧"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "legends02",
+  "cat": "legends",
+  "text": {
+   "en": "Which club made Pelé famous?",
+   "pt-BR": "Em qual clube Pelé ficou famoso?",
+   "es": "¿En qué club se hizo famoso Pelé?",
+   "de": "Bei welchem Verein wurde Pelé berühmt?",
+   "fr": "Dans quel club Pelé est-il devenu célèbre ?",
+   "it": "In quale club diventò famoso Pelé?",
+   "ar": "مع أي نادٍ سطع نجم بيليه؟",
+   "zh-Hant": "比利在哪支球會成名？"
+  },
+  "options": {
+   "en": [
+    "Santos",
+    "Flamengo",
+    "Grêmio",
+    "Bahia"
+   ],
+   "pt-BR": [
+    "Santos",
+    "Flamengo",
+    "Grêmio",
+    "Bahia"
+   ],
+   "es": [
+    "Santos",
+    "Flamengo",
+    "Grêmio",
+    "Bahia"
+   ],
+   "de": [
+    "Santos",
+    "Flamengo",
+    "Grêmio",
+    "Bahia"
+   ],
+   "fr": [
+    "Santos",
+    "Flamengo",
+    "Grêmio",
+    "Bahia"
+   ],
+   "it": [
+    "Santos",
+    "Flamengo",
+    "Grêmio",
+    "Bahia"
+   ],
+   "ar": [
+    "سانتوس",
+    "فلامنغو",
+    "غريميو",
+    "باهيا"
+   ],
+   "zh-Hant": [
+    "桑托斯",
+    "弗拉門戈",
+    "格雷米奧",
+    "巴伊亞"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "legends03",
+  "cat": "legends",
+  "text": {
+   "en": "Which Brazilian was nicknamed Alegria do Povo?",
+   "pt-BR": "Qual brasileiro era chamado de Alegria do Povo?",
+   "es": "¿Qué brasileño era apodado Alegria do Povo?",
+   "de": "Welcher Brasilianer trug den Beinamen Alegria do Povo?",
+   "fr": "Quel Brésilien était surnommé Alegria do Povo ?",
+   "it": "Quale brasiliano era soprannominato Alegria do Povo?",
+   "ar": "أي لاعب برازيلي لُقّب بفرحة الشعب؟",
+   "zh-Hant": "哪位巴西球員被暱稱為「人民的喜悅」？"
+  },
+  "options": {
+   "en": [
+    "Garrincha",
+    "Pelé",
+    "Zico",
+    "Cafu"
+   ],
+   "pt-BR": [
+    "Garrincha",
+    "Pelé",
+    "Zico",
+    "Cafu"
+   ],
+   "es": [
+    "Garrincha",
+    "Pelé",
+    "Zico",
+    "Cafu"
+   ],
+   "de": [
+    "Garrincha",
+    "Pelé",
+    "Zico",
+    "Cafu"
+   ],
+   "fr": [
+    "Garrincha",
+    "Pelé",
+    "Zico",
+    "Cafu"
+   ],
+   "it": [
+    "Garrincha",
+    "Pelé",
+    "Zico",
+    "Cafu"
+   ],
+   "ar": [
+    "غارينشا",
+    "بيليه",
+    "زيكو",
+    "كافو"
+   ],
+   "zh-Hant": [
+    "加林查",
+    "比利",
+    "濟科",
+    "卡富"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "legends04",
+  "cat": "legends",
+  "text": {
+   "en": "Which Rio club is closely linked to Garrincha?",
+   "pt-BR": "Qual clube carioca é ligado a Garrincha?",
+   "es": "¿Qué club de Río está ligado a Garrincha?",
+   "de": "Welcher Verein aus Rio ist eng mit Garrincha verbunden?",
+   "fr": "Quel club de Rio est lié à Garrincha ?",
+   "it": "Quale club di Rio è legato a Garrincha?",
+   "ar": "بأي نادٍ من ريو ارتبط اسم غارينشا؟",
+   "zh-Hant": "加林查與里約的哪支球會淵源深厚？"
+  },
+  "options": {
+   "en": [
+    "Botafogo",
+    "Flamengo",
+    "Fluminense",
+    "Vasco da Gama"
+   ],
+   "pt-BR": [
+    "Botafogo",
+    "Flamengo",
+    "Fluminense",
+    "Vasco da Gama"
+   ],
+   "es": [
+    "Botafogo",
+    "Flamengo",
+    "Fluminense",
+    "Vasco da Gama"
+   ],
+   "de": [
+    "Botafogo",
+    "Flamengo",
+    "Fluminense",
+    "Vasco da Gama"
+   ],
+   "fr": [
+    "Botafogo",
+    "Flamengo",
+    "Fluminense",
+    "Vasco da Gama"
+   ],
+   "it": [
+    "Botafogo",
+    "Flamengo",
+    "Fluminense",
+    "Vasco da Gama"
+   ],
+   "ar": [
+    "بوتافوغو",
+    "فلامنغو",
+    "فلومينينسي",
+    "فاسكو دا غاما"
+   ],
+   "zh-Hant": [
+    "博塔弗戈",
+    "弗拉門戈",
+    "弗魯米嫩塞",
+    "瓦斯科達伽馬"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "legends05",
+  "cat": "legends",
+  "text": {
+   "en": "Which club is closely linked to Zico?",
+   "pt-BR": "Qual clube é ligado a Zico?",
+   "es": "¿Qué club está ligado a Zico?",
+   "de": "Welcher Verein ist eng mit Zico verbunden?",
+   "fr": "Quel club est lié à Zico ?",
+   "it": "Quale club è legato a Zico?",
+   "ar": "بأي نادٍ ارتبط اسم زيكو؟",
+   "zh-Hant": "哪支球會與濟科的球員生涯關係最密切？"
+  },
+  "options": {
+   "en": [
+    "Flamengo",
+    "Santos",
+    "Grêmio",
+    "Cruzeiro"
+   ],
+   "pt-BR": [
+    "Flamengo",
+    "Santos",
+    "Grêmio",
+    "Cruzeiro"
+   ],
+   "es": [
+    "Flamengo",
+    "Santos",
+    "Grêmio",
+    "Cruzeiro"
+   ],
+   "de": [
+    "Flamengo",
+    "Santos",
+    "Grêmio",
+    "Cruzeiro"
+   ],
+   "fr": [
+    "Flamengo",
+    "Santos",
+    "Grêmio",
+    "Cruzeiro"
+   ],
+   "it": [
+    "Flamengo",
+    "Santos",
+    "Grêmio",
+    "Cruzeiro"
+   ],
+   "ar": [
+    "فلامنغو",
+    "سانتوس",
+    "غريميو",
+    "كروزيرو"
+   ],
+   "zh-Hant": [
+    "弗拉門戈",
+    "桑托斯",
+    "格雷米奧",
+    "克魯塞羅"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "legends06",
+  "cat": "legends",
+  "text": {
+   "en": "Which Brazilian was known as the Doctor?",
+   "pt-BR": "Qual brasileiro era conhecido como Doutor?",
+   "es": "¿Qué brasileño era conocido como el Doctor?",
+   "de": "Welcher Brasilianer war als Doktor bekannt?",
+   "fr": "Quel Brésilien était surnommé le Docteur ?",
+   "it": "Quale brasiliano era noto come il Dottore?",
+   "ar": "أي لاعب برازيلي عُرف بلقب الطبيب؟",
+   "zh-Hant": "哪位巴西球員有「博士」的稱號？"
+  },
+  "options": {
+   "en": [
+    "Sócrates",
+    "Cafu",
+    "Rivaldo",
+    "Kaká"
+   ],
+   "pt-BR": [
+    "Sócrates",
+    "Cafu",
+    "Rivaldo",
+    "Kaká"
+   ],
+   "es": [
+    "Sócrates",
+    "Cafu",
+    "Rivaldo",
+    "Kaká"
+   ],
+   "de": [
+    "Sócrates",
+    "Cafu",
+    "Rivaldo",
+    "Kaká"
+   ],
+   "fr": [
+    "Sócrates",
+    "Cafu",
+    "Rivaldo",
+    "Kaká"
+   ],
+   "it": [
+    "Sócrates",
+    "Cafu",
+    "Rivaldo",
+    "Kaká"
+   ],
+   "ar": [
+    "سقراط",
+    "كافو",
+    "ريفالدو",
+    "كاكا"
+   ],
+   "zh-Hant": [
+    "蘇格拉底",
+    "卡富",
+    "里瓦爾多",
+    "卡卡"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "legends07",
+  "cat": "legends",
+  "text": {
+   "en": "Which player won three men’s World Cups?",
+   "pt-BR": "Qual jogador ganhou três Copas masculinas?",
+   "es": "¿Qué jugador ganó tres Mundiales masculinos?",
+   "de": "Welcher Spieler gewann drei Männer-Weltmeisterschaften?",
+   "fr": "Quel joueur a gagné trois Coupes du monde masculines ?",
+   "it": "Quale giocatore vinse tre Mondiali maschili?",
+   "ar": "من فاز بكأس العالم للرجال ثلاث مرات؟",
+   "zh-Hant": "哪位球員曾三度奪得男子世界盃冠軍？"
+  },
+  "options": {
+   "en": [
+    "Pelé",
+    "Ronaldo",
+    "Zico",
+    "Ronaldinho"
+   ],
+   "pt-BR": [
+    "Pelé",
+    "Ronaldo",
+    "Zico",
+    "Ronaldinho"
+   ],
+   "es": [
+    "Pelé",
+    "Ronaldo",
+    "Zico",
+    "Ronaldinho"
+   ],
+   "de": [
+    "Pelé",
+    "Ronaldo",
+    "Zico",
+    "Ronaldinho"
+   ],
+   "fr": [
+    "Pelé",
+    "Ronaldo",
+    "Zico",
+    "Ronaldinho"
+   ],
+   "it": [
+    "Pelé",
+    "Ronaldo",
+    "Zico",
+    "Ronaldinho"
+   ],
+   "ar": [
+    "بيليه",
+    "رونالدو",
+    "زيكو",
+    "رونالدينيو"
+   ],
+   "zh-Hant": [
+    "比利",
+    "羅納度",
+    "濟科",
+    "羅納迪尼奧"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "legends08",
+  "cat": "legends",
+  "text": {
+   "en": "Which Brazilian starred in the 1994 men’s title campaign?",
+   "pt-BR": "Qual brasileiro se destacou no título masculino de 1994?",
+   "es": "¿Qué brasileño destacó en el título masculino de 1994?",
+   "de": "Welcher Brasilianer glänzte beim Männer-WM-Titel 1994?",
+   "fr": "Quel Brésilien a brillé lors du titre masculin de 1994 ?",
+   "it": "Quale brasiliano brillò nel titolo maschile del 1994?",
+   "ar": "أي نجم برازيلي برز خلال مسيرة التتويج بكأس العالم للرجال عام ١٩٩٤؟",
+   "zh-Hant": "哪位巴西球星在 1994 年男子世界盃的奪冠之路上大放異彩？"
+  },
+  "options": {
+   "en": [
+    "Romário",
+    "Kaká",
+    "Neymar",
+    "Vinícius Júnior"
+   ],
+   "pt-BR": [
+    "Romário",
+    "Kaká",
+    "Neymar",
+    "Vinícius Júnior"
+   ],
+   "es": [
+    "Romário",
+    "Kaká",
+    "Neymar",
+    "Vinícius Júnior"
+   ],
+   "de": [
+    "Romário",
+    "Kaká",
+    "Neymar",
+    "Vinícius Júnior"
+   ],
+   "fr": [
+    "Romário",
+    "Kaká",
+    "Neymar",
+    "Vinícius Júnior"
+   ],
+   "it": [
+    "Romário",
+    "Kaká",
+    "Neymar",
+    "Vinícius Júnior"
+   ],
+   "ar": [
+    "روماريو",
+    "كاكا",
+    "نيمار",
+    "فينيسيوس جونيور"
+   ],
+   "zh-Hant": [
+    "羅馬里奧",
+    "卡卡",
+    "內馬爾",
+    "維尼修斯·儒尼奧爾"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "legends09",
+  "cat": "legends",
+  "text": {
+   "en": "Who scored eight goals at the 2002 men’s World Cup?",
+   "pt-BR": "Quem marcou oito gols na Copa masculina de 2002?",
+   "es": "¿Quién marcó ocho goles en el Mundial masculino de 2002?",
+   "de": "Wer erzielte acht Tore bei der Männer-WM 2002?",
+   "fr": "Qui a marqué huit buts à la Coupe du monde masculine 2002 ?",
+   "it": "Chi segnò otto gol al Mondiale maschile del 2002?",
+   "ar": "من سجّل ثمانية أهداف في كأس العالم للرجال عام ٢٠٠٢؟",
+   "zh-Hant": "誰在 2002 年男子世界盃攻入八球？"
+  },
+  "options": {
+   "en": [
+    "Ronaldo",
+    "Rivaldo",
+    "Ronaldinho",
+    "Cafu"
+   ],
+   "pt-BR": [
+    "Ronaldo",
+    "Rivaldo",
+    "Ronaldinho",
+    "Cafu"
+   ],
+   "es": [
+    "Ronaldo",
+    "Rivaldo",
+    "Ronaldinho",
+    "Cafu"
+   ],
+   "de": [
+    "Ronaldo",
+    "Rivaldo",
+    "Ronaldinho",
+    "Cafu"
+   ],
+   "fr": [
+    "Ronaldo",
+    "Rivaldo",
+    "Ronaldinho",
+    "Cafu"
+   ],
+   "it": [
+    "Ronaldo",
+    "Rivaldo",
+    "Ronaldinho",
+    "Cafu"
+   ],
+   "ar": [
+    "رونالدو",
+    "ريفالدو",
+    "رونالدينيو",
+    "كافو"
+   ],
+   "zh-Hant": [
+    "羅納度",
+    "里瓦爾多",
+    "羅納迪尼奧",
+    "卡富"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "legends10",
+  "cat": "legends",
+  "text": {
+   "en": "Which Brazilian won the 2007 Ballon d’Or?",
+   "pt-BR": "Qual brasileiro ganhou a Bola de Ouro de 2007?",
+   "es": "¿Qué brasileño ganó el Balón de Oro de 2007?",
+   "de": "Welcher Brasilianer gewann den Ballon d’Or 2007?",
+   "fr": "Quel Brésilien a remporté le Ballon d’Or 2007 ?",
+   "it": "Quale brasiliano vinse il Pallone d’Oro 2007?",
+   "ar": "أي لاعب برازيلي فاز بالكرة الذهبية عام ٢٠٠٧؟",
+   "zh-Hant": "哪位巴西球員贏得了 2007 年金球獎？"
+  },
+  "options": {
+   "en": [
+    "Kaká",
+    "Ronaldo",
+    "Zico",
+    "Cafu"
+   ],
+   "pt-BR": [
+    "Kaká",
+    "Ronaldo",
+    "Zico",
+    "Cafu"
+   ],
+   "es": [
+    "Kaká",
+    "Ronaldo",
+    "Zico",
+    "Cafu"
+   ],
+   "de": [
+    "Kaká",
+    "Ronaldo",
+    "Zico",
+    "Cafu"
+   ],
+   "fr": [
+    "Kaká",
+    "Ronaldo",
+    "Zico",
+    "Cafu"
+   ],
+   "it": [
+    "Kaká",
+    "Ronaldo",
+    "Zico",
+    "Cafu"
+   ],
+   "ar": [
+    "كاكا",
+    "رونالدو",
+    "زيكو",
+    "كافو"
+   ],
+   "zh-Hant": [
+    "卡卡",
+    "羅納度",
+    "濟科",
+    "卡富"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "legends11",
+  "cat": "legends",
+  "text": {
+   "en": "Which position did Cafu play?",
+   "pt-BR": "Em qual posição Cafu jogava?",
+   "es": "¿En qué posición jugaba Cafu?",
+   "de": "Auf welcher Position spielte Cafu?",
+   "fr": "À quel poste jouait Cafu ?",
+   "it": "In quale ruolo giocava Cafu?",
+   "ar": "في أي مركز لعب كافو؟",
+   "zh-Hant": "卡富在場上擔任哪個位置？"
+  },
+  "options": {
+   "en": [
+    "Right-back",
+    "Goalkeeper",
+    "Striker",
+    "Centre-back"
+   ],
+   "pt-BR": [
+    "Lateral-direito",
+    "Goleiro",
+    "Atacante",
+    "Zagueiro"
+   ],
+   "es": [
+    "Lateral derecho",
+    "Portero",
+    "Delantero",
+    "Defensa central"
+   ],
+   "de": [
+    "Rechtsverteidiger",
+    "Torwart",
+    "Stürmer",
+    "Innenverteidiger"
+   ],
+   "fr": [
+    "Arrière droit",
+    "Gardien",
+    "Avant-centre",
+    "Défenseur central"
+   ],
+   "it": [
+    "Terzino destro",
+    "Portiere",
+    "Attaccante",
+    "Difensore centrale"
+   ],
+   "ar": [
+    "ظهير أيمن",
+    "حارس مرمى",
+    "مهاجم صريح",
+    "قلب دفاع"
+   ],
+   "zh-Hant": [
+    "右後衛",
+    "守門員",
+    "前鋒",
+    "中後衛"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "legends12",
+  "cat": "legends",
+  "text": {
+   "en": "Which position did Taffarel play?",
+   "pt-BR": "Em qual posição Taffarel jogava?",
+   "es": "¿En qué posición jugaba Taffarel?",
+   "de": "Auf welcher Position spielte Taffarel?",
+   "fr": "À quel poste jouait Taffarel ?",
+   "it": "In quale ruolo giocava Taffarel?",
+   "ar": "في أي مركز لعب تافاريل؟",
+   "zh-Hant": "塔法雷爾在場上擔任哪個位置？"
+  },
+  "options": {
+   "en": [
+    "Goalkeeper",
+    "Striker",
+    "Right-back",
+    "Midfielder"
+   ],
+   "pt-BR": [
+    "Goleiro",
+    "Atacante",
+    "Lateral-direito",
+    "Meio-campista"
+   ],
+   "es": [
+    "Portero",
+    "Delantero",
+    "Lateral derecho",
+    "Centrocampista"
+   ],
+   "de": [
+    "Torwart",
+    "Stürmer",
+    "Rechtsverteidiger",
+    "Mittelfeldspieler"
+   ],
+   "fr": [
+    "Gardien",
+    "Avant-centre",
+    "Arrière droit",
+    "Milieu"
+   ],
+   "it": [
+    "Portiere",
+    "Attaccante",
+    "Terzino destro",
+    "Centrocampista"
+   ],
+   "ar": [
+    "حارس مرمى",
+    "مهاجم صريح",
+    "ظهير أيمن",
+    "لاعب وسط"
+   ],
+   "zh-Hant": [
+    "守門員",
+    "前鋒",
+    "右後衛",
+    "中場"
+   ]
+  },
+  "source": "fifa",
+  "answer": 0
+ },
+ {
+  "id": "derbies01",
+  "cat": "derbies",
+  "text": {
+   "en": "Which clubs contest Fla-Flu?",
+   "pt-BR": "Quais clubes disputam o Fla-Flu?",
+   "es": "¿Qué clubes disputan el Fla-Flu?",
+   "de": "Welche Vereine spielen im Fla-Flu?",
+   "fr": "Quels clubs disputent le Fla-Flu ?",
+   "it": "Quali club disputano il Fla-Flu?",
+   "ar": "أي فريقين يخوضان ديربي فلا–فلو؟",
+   "zh-Hant": "哪兩支球會在「弗拉–弗魯」（Fla-Flu）德比交手？"
+  },
+  "options": {
+   "en": [
+    "Flamengo + Fluminense",
+    "Santos + Corinthians",
+    "Bahia + Vitória",
+    "Grêmio + Internacional"
+   ],
+   "pt-BR": [
+    "Flamengo + Fluminense",
+    "Santos + Corinthians",
+    "Bahia + Vitória",
+    "Grêmio + Internacional"
+   ],
+   "es": [
+    "Flamengo + Fluminense",
+    "Santos + Corinthians",
+    "Bahia + Vitória",
+    "Grêmio + Internacional"
+   ],
+   "de": [
+    "Flamengo + Fluminense",
+    "Santos + Corinthians",
+    "Bahia + Vitória",
+    "Grêmio + Internacional"
+   ],
+   "fr": [
+    "Flamengo + Fluminense",
+    "Santos + Corinthians",
+    "Bahia + Vitória",
+    "Grêmio + Internacional"
+   ],
+   "it": [
+    "Flamengo + Fluminense",
+    "Santos + Corinthians",
+    "Bahia + Vitória",
+    "Grêmio + Internacional"
+   ],
+   "ar": [
+    "فلامنغو وفلومينينسي",
+    "سانتوس وكورينثيانز",
+    "باهيا وفيتوريا",
+    "غريميو وإنترناسيونال"
+   ],
+   "zh-Hant": [
+    "弗拉門戈 與 弗魯米嫩塞",
+    "桑托斯 與 科林蒂安",
+    "巴伊亞 與 維多利亞",
+    "格雷米奧 與 巴西國際"
+   ]
+  },
+  "source": "derby",
+  "answer": 0
+ },
+ {
+  "id": "derbies02",
+  "cat": "derbies",
+  "text": {
+   "en": "Which clubs contest Gre-Nal?",
+   "pt-BR": "Quais clubes disputam o Gre-Nal?",
+   "es": "¿Qué clubes disputan el Gre-Nal?",
+   "de": "Welche Vereine spielen im Gre-Nal?",
+   "fr": "Quels clubs disputent le Gre-Nal ?",
+   "it": "Quali club disputano il Gre-Nal?",
+   "ar": "أي فريقين يخوضان ديربي غري–نال؟",
+   "zh-Hant": "哪兩支球會在「格雷–納爾」（Gre-Nal）德比交手？"
+  },
+  "options": {
+   "en": [
+    "Grêmio + Internacional",
+    "Flamengo + Fluminense",
+    "Santos + Palmeiras",
+    "Bahia + Vitória"
+   ],
+   "pt-BR": [
+    "Grêmio + Internacional",
+    "Flamengo + Fluminense",
+    "Santos + Palmeiras",
+    "Bahia + Vitória"
+   ],
+   "es": [
+    "Grêmio + Internacional",
+    "Flamengo + Fluminense",
+    "Santos + Palmeiras",
+    "Bahia + Vitória"
+   ],
+   "de": [
+    "Grêmio + Internacional",
+    "Flamengo + Fluminense",
+    "Santos + Palmeiras",
+    "Bahia + Vitória"
+   ],
+   "fr": [
+    "Grêmio + Internacional",
+    "Flamengo + Fluminense",
+    "Santos + Palmeiras",
+    "Bahia + Vitória"
+   ],
+   "it": [
+    "Grêmio + Internacional",
+    "Flamengo + Fluminense",
+    "Santos + Palmeiras",
+    "Bahia + Vitória"
+   ],
+   "ar": [
+    "غريميو وإنترناسيونال",
+    "فلامنغو وفلومينينسي",
+    "سانتوس وبالميراس",
+    "باهيا وفيتوريا"
+   ],
+   "zh-Hant": [
+    "格雷米奧 與 巴西國際",
+    "弗拉門戈 與 弗魯米嫩塞",
+    "桑托斯 與 帕爾梅拉斯",
+    "巴伊亞 與 維多利亞"
+   ]
+  },
+  "source": "derby",
+  "answer": 0
+ },
+ {
+  "id": "derbies03",
+  "cat": "derbies",
+  "text": {
+   "en": "Which clubs contest Dérbi Paulista?",
+   "pt-BR": "Quais clubes disputam o Dérbi Paulista?",
+   "es": "¿Qué clubes disputan el Dérbi Paulista?",
+   "de": "Welche Vereine spielen im Dérbi Paulista?",
+   "fr": "Quels clubs disputent le Dérbi Paulista ?",
+   "it": "Quali club disputano il Dérbi Paulista?",
+   "ar": "أي فريقين يخوضان ديربي باوليستا؟",
+   "zh-Hant": "哪兩支球會在聖保羅德比（Dérbi Paulista）交手？"
+  },
+  "options": {
+   "en": [
+    "Corinthians + Palmeiras",
+    "Santos + São Paulo",
+    "Flamengo + Vasco da Gama",
+    "Grêmio + Internacional"
+   ],
+   "pt-BR": [
+    "Corinthians + Palmeiras",
+    "Santos + São Paulo",
+    "Flamengo + Vasco da Gama",
+    "Grêmio + Internacional"
+   ],
+   "es": [
+    "Corinthians + Palmeiras",
+    "Santos + São Paulo",
+    "Flamengo + Vasco da Gama",
+    "Grêmio + Internacional"
+   ],
+   "de": [
+    "Corinthians + Palmeiras",
+    "Santos + São Paulo",
+    "Flamengo + Vasco da Gama",
+    "Grêmio + Internacional"
+   ],
+   "fr": [
+    "Corinthians + Palmeiras",
+    "Santos + São Paulo",
+    "Flamengo + Vasco da Gama",
+    "Grêmio + Internacional"
+   ],
+   "it": [
+    "Corinthians + Palmeiras",
+    "Santos + São Paulo",
+    "Flamengo + Vasco da Gama",
+    "Grêmio + Internacional"
+   ],
+   "ar": [
+    "كورينثيانز وبالميراس",
+    "سانتوس وساو باولو",
+    "فلامنغو وفاسكو دا غاما",
+    "غريميو وإنترناسيونال"
+   ],
+   "zh-Hant": [
+    "科林蒂安 與 帕爾梅拉斯",
+    "桑托斯 與 聖保羅",
+    "弗拉門戈 與 瓦斯科達伽馬",
+    "格雷米奧 與 巴西國際"
+   ]
+  },
+  "source": "derby",
+  "answer": 0
+ },
+ {
+  "id": "derbies04",
+  "cat": "derbies",
+  "text": {
+   "en": "Which clubs contest Clássico dos Milhões?",
+   "pt-BR": "Quais clubes disputam o Clássico dos Milhões?",
+   "es": "¿Qué clubes disputan el Clássico dos Milhões?",
+   "de": "Welche Vereine spielen im Clássico dos Milhões?",
+   "fr": "Quels clubs disputent le Clássico dos Milhões ?",
+   "it": "Quali club disputano il Clássico dos Milhões?",
+   "ar": "أي فريقين يخوضان كلاسيكو الملايين؟",
+   "zh-Hant": "哪兩支球會在「百萬人德比」（Clássico dos Milhões）交手？"
+  },
+  "options": {
+   "en": [
+    "Flamengo + Vasco da Gama",
+    "Flamengo + Fluminense",
+    "Botafogo + Fluminense",
+    "Santos + Corinthians"
+   ],
+   "pt-BR": [
+    "Flamengo + Vasco da Gama",
+    "Flamengo + Fluminense",
+    "Botafogo + Fluminense",
+    "Santos + Corinthians"
+   ],
+   "es": [
+    "Flamengo + Vasco da Gama",
+    "Flamengo + Fluminense",
+    "Botafogo + Fluminense",
+    "Santos + Corinthians"
+   ],
+   "de": [
+    "Flamengo + Vasco da Gama",
+    "Flamengo + Fluminense",
+    "Botafogo + Fluminense",
+    "Santos + Corinthians"
+   ],
+   "fr": [
+    "Flamengo + Vasco da Gama",
+    "Flamengo + Fluminense",
+    "Botafogo + Fluminense",
+    "Santos + Corinthians"
+   ],
+   "it": [
+    "Flamengo + Vasco da Gama",
+    "Flamengo + Fluminense",
+    "Botafogo + Fluminense",
+    "Santos + Corinthians"
+   ],
+   "ar": [
+    "فلامنغو وفاسكو دا غاما",
+    "فلامنغو وفلومينينسي",
+    "بوتافوغو وفلومينينسي",
+    "سانتوس وكورينثيانز"
+   ],
+   "zh-Hant": [
+    "弗拉門戈 與 瓦斯科達伽馬",
+    "弗拉門戈 與 弗魯米嫩塞",
+    "博塔弗戈 與 弗魯米嫩塞",
+    "桑托斯 與 科林蒂安"
+   ]
+  },
+  "source": "derby",
+  "answer": 0
+ },
+ {
+  "id": "derbies05",
+  "cat": "derbies",
+  "text": {
+   "en": "Which clubs contest Ba-Vi?",
+   "pt-BR": "Quais clubes disputam o Ba-Vi?",
+   "es": "¿Qué clubes disputan el Ba-Vi?",
+   "de": "Welche Vereine spielen im Ba-Vi?",
+   "fr": "Quels clubs disputent le Ba-Vi ?",
+   "it": "Quali club disputano il Ba-Vi?",
+   "ar": "أي فريقين يخوضان ديربي با–في؟",
+   "zh-Hant": "哪兩支球會在巴維德比（Ba-Vi）交手？"
+  },
+  "options": {
+   "en": [
+    "Bahia + Vitória",
+    "Grêmio + Internacional",
+    "Corinthians + Palmeiras",
+    "Cruzeiro + Atlético Mineiro"
+   ],
+   "pt-BR": [
+    "Bahia + Vitória",
+    "Grêmio + Internacional",
+    "Corinthians + Palmeiras",
+    "Cruzeiro + Atlético Mineiro"
+   ],
+   "es": [
+    "Bahia + Vitória",
+    "Grêmio + Internacional",
+    "Corinthians + Palmeiras",
+    "Cruzeiro + Atlético Mineiro"
+   ],
+   "de": [
+    "Bahia + Vitória",
+    "Grêmio + Internacional",
+    "Corinthians + Palmeiras",
+    "Cruzeiro + Atlético Mineiro"
+   ],
+   "fr": [
+    "Bahia + Vitória",
+    "Grêmio + Internacional",
+    "Corinthians + Palmeiras",
+    "Cruzeiro + Atlético Mineiro"
+   ],
+   "it": [
+    "Bahia + Vitória",
+    "Grêmio + Internacional",
+    "Corinthians + Palmeiras",
+    "Cruzeiro + Atlético Mineiro"
+   ],
+   "ar": [
+    "باهيا وفيتوريا",
+    "غريميو وإنترناسيونال",
+    "كورينثيانز وبالميراس",
+    "كروزيرو وأتلتيكو مينيرو"
+   ],
+   "zh-Hant": [
+    "巴伊亞 與 維多利亞",
+    "格雷米奧 與 巴西國際",
+    "科林蒂安 與 帕爾梅拉斯",
+    "克魯塞羅 與 米內羅競技"
+   ]
+  },
+  "source": "derby",
+  "answer": 0
+ },
+ {
+  "id": "derbies06",
+  "cat": "derbies",
+  "text": {
+   "en": "Which clubs contest Clássico-Rei?",
+   "pt-BR": "Quais clubes disputam o Clássico-Rei?",
+   "es": "¿Qué clubes disputan el Clássico-Rei?",
+   "de": "Welche Vereine spielen im Clássico-Rei?",
+   "fr": "Quels clubs disputent le Clássico-Rei ?",
+   "it": "Quali club disputano il Clássico-Rei?",
+   "ar": "أي فريقين يخوضان كلاسيكو الملك؟",
+   "zh-Hant": "哪兩支球會在「國王德比」（Clássico-Rei）交手？"
+  },
+  "options": {
+   "en": [
+    "Ceará + Fortaleza",
+    "Bahia + Vitória",
+    "Flamengo + Vasco da Gama",
+    "Corinthians + Palmeiras"
+   ],
+   "pt-BR": [
+    "Ceará + Fortaleza",
+    "Bahia + Vitória",
+    "Flamengo + Vasco da Gama",
+    "Corinthians + Palmeiras"
+   ],
+   "es": [
+    "Ceará + Fortaleza",
+    "Bahia + Vitória",
+    "Flamengo + Vasco da Gama",
+    "Corinthians + Palmeiras"
+   ],
+   "de": [
+    "Ceará + Fortaleza",
+    "Bahia + Vitória",
+    "Flamengo + Vasco da Gama",
+    "Corinthians + Palmeiras"
+   ],
+   "fr": [
+    "Ceará + Fortaleza",
+    "Bahia + Vitória",
+    "Flamengo + Vasco da Gama",
+    "Corinthians + Palmeiras"
+   ],
+   "it": [
+    "Ceará + Fortaleza",
+    "Bahia + Vitória",
+    "Flamengo + Vasco da Gama",
+    "Corinthians + Palmeiras"
+   ],
+   "ar": [
+    "سيارا وفورتاليزا",
+    "باهيا وفيتوريا",
+    "فلامنغو وفاسكو دا غاما",
+    "كورينثيانز وبالميراس"
+   ],
+   "zh-Hant": [
+    "塞阿拉 與 福塔萊薩",
+    "巴伊亞 與 維多利亞",
+    "弗拉門戈 與 瓦斯科達伽馬",
+    "科林蒂安 與 帕爾梅拉斯"
+   ]
+  },
+  "source": "derby",
+  "answer": 0
+ },
+ {
+  "id": "derbies07",
+  "cat": "derbies",
+  "text": {
+   "en": "Which clubs contest Clássico dos Clássicos?",
+   "pt-BR": "Quais clubes disputam o Clássico dos Clássicos?",
+   "es": "¿Qué clubes disputan el Clássico dos Clássicos?",
+   "de": "Welche Vereine spielen im Clássico dos Clássicos?",
+   "fr": "Quels clubs disputent le Clássico dos Clássicos ?",
+   "it": "Quali club disputano il Clássico dos Clássicos?",
+   "ar": "أي فريقين يخوضان كلاسيكو الكلاسيكيات؟",
+   "zh-Hant": "哪兩支球會在「經典中的經典」（Clássico dos Clássicos）交手？"
+  },
+  "options": {
+   "en": [
+    "Náutico + Sport",
+    "Bahia + Vitória",
+    "Ceará + Fortaleza",
+    "Grêmio + Internacional"
+   ],
+   "pt-BR": [
+    "Náutico + Sport",
+    "Bahia + Vitória",
+    "Ceará + Fortaleza",
+    "Grêmio + Internacional"
+   ],
+   "es": [
+    "Náutico + Sport",
+    "Bahia + Vitória",
+    "Ceará + Fortaleza",
+    "Grêmio + Internacional"
+   ],
+   "de": [
+    "Náutico + Sport",
+    "Bahia + Vitória",
+    "Ceará + Fortaleza",
+    "Grêmio + Internacional"
+   ],
+   "fr": [
+    "Náutico + Sport",
+    "Bahia + Vitória",
+    "Ceará + Fortaleza",
+    "Grêmio + Internacional"
+   ],
+   "it": [
+    "Náutico + Sport",
+    "Bahia + Vitória",
+    "Ceará + Fortaleza",
+    "Grêmio + Internacional"
+   ],
+   "ar": [
+    "ناوتيكو وسبورت ريسيفي",
+    "باهيا وفيتوريا",
+    "سيارا وفورتاليزا",
+    "غريميو وإنترناسيونال"
+   ],
+   "zh-Hant": [
+    "瑙蒂科 與 勒西菲體育",
+    "巴伊亞 與 維多利亞",
+    "塞阿拉 與 福塔萊薩",
+    "格雷米奧 與 巴西國際"
+   ]
+  },
+  "source": "derby",
+  "answer": 0
+ },
+ {
+  "id": "derbies08",
+  "cat": "derbies",
+  "text": {
+   "en": "Which clubs contest San-São?",
+   "pt-BR": "Quais clubes disputam o San-São?",
+   "es": "¿Qué clubes disputan el San-São?",
+   "de": "Welche Vereine spielen im San-São?",
+   "fr": "Quels clubs disputent le San-São ?",
+   "it": "Quali club disputano il San-São?",
+   "ar": "أي فريقين يخوضان ديربي سان–ساو؟",
+   "zh-Hant": "哪兩支球會在桑聖德比（San-São）交手？"
+  },
+  "options": {
+   "en": [
+    "Santos + São Paulo",
+    "Santos + Palmeiras",
+    "Corinthians + Palmeiras",
+    "Flamengo + Fluminense"
+   ],
+   "pt-BR": [
+    "Santos + São Paulo",
+    "Santos + Palmeiras",
+    "Corinthians + Palmeiras",
+    "Flamengo + Fluminense"
+   ],
+   "es": [
+    "Santos + São Paulo",
+    "Santos + Palmeiras",
+    "Corinthians + Palmeiras",
+    "Flamengo + Fluminense"
+   ],
+   "de": [
+    "Santos + São Paulo",
+    "Santos + Palmeiras",
+    "Corinthians + Palmeiras",
+    "Flamengo + Fluminense"
+   ],
+   "fr": [
+    "Santos + São Paulo",
+    "Santos + Palmeiras",
+    "Corinthians + Palmeiras",
+    "Flamengo + Fluminense"
+   ],
+   "it": [
+    "Santos + São Paulo",
+    "Santos + Palmeiras",
+    "Corinthians + Palmeiras",
+    "Flamengo + Fluminense"
+   ],
+   "ar": [
+    "سانتوس وساو باولو",
+    "سانتوس وبالميراس",
+    "كورينثيانز وبالميراس",
+    "فلامنغو وفلومينينسي"
+   ],
+   "zh-Hant": [
+    "桑托斯 與 聖保羅",
+    "桑托斯 與 帕爾梅拉斯",
+    "科林蒂安 與 帕爾梅拉斯",
+    "弗拉門戈 與 弗魯米嫩塞"
+   ]
+  },
+  "source": "derby",
+  "answer": 0
+ },
+ {
+  "id": "derbies09",
+  "cat": "derbies",
+  "text": {
+   "en": "Which clubs contest Choque-Rei?",
+   "pt-BR": "Quais clubes disputam o Choque-Rei?",
+   "es": "¿Qué clubes disputan el Choque-Rei?",
+   "de": "Welche Vereine spielen im Choque-Rei?",
+   "fr": "Quels clubs disputent le Choque-Rei ?",
+   "it": "Quali club disputano il Choque-Rei?",
+   "ar": "أي فريقين يخوضان ديربي تشوكي–ري؟",
+   "zh-Hant": "哪兩支球會在「王者對決」（Choque-Rei）交手？"
+  },
+  "options": {
+   "en": [
+    "Palmeiras + São Paulo",
+    "Santos + Corinthians",
+    "Flamengo + Vasco da Gama",
+    "Bahia + Vitória"
+   ],
+   "pt-BR": [
+    "Palmeiras + São Paulo",
+    "Santos + Corinthians",
+    "Flamengo + Vasco da Gama",
+    "Bahia + Vitória"
+   ],
+   "es": [
+    "Palmeiras + São Paulo",
+    "Santos + Corinthians",
+    "Flamengo + Vasco da Gama",
+    "Bahia + Vitória"
+   ],
+   "de": [
+    "Palmeiras + São Paulo",
+    "Santos + Corinthians",
+    "Flamengo + Vasco da Gama",
+    "Bahia + Vitória"
+   ],
+   "fr": [
+    "Palmeiras + São Paulo",
+    "Santos + Corinthians",
+    "Flamengo + Vasco da Gama",
+    "Bahia + Vitória"
+   ],
+   "it": [
+    "Palmeiras + São Paulo",
+    "Santos + Corinthians",
+    "Flamengo + Vasco da Gama",
+    "Bahia + Vitória"
+   ],
+   "ar": [
+    "بالميراس وساو باولو",
+    "سانتوس وكورينثيانز",
+    "فلامنغو وفاسكو دا غاما",
+    "باهيا وفيتوريا"
+   ],
+   "zh-Hant": [
+    "帕爾梅拉斯 與 聖保羅",
+    "桑托斯 與 科林蒂安",
+    "弗拉門戈 與 瓦斯科達伽馬",
+    "巴伊亞 與 維多利亞"
+   ]
+  },
+  "source": "derby",
+  "answer": 0
+ },
+ {
+  "id": "derbies10",
+  "cat": "derbies",
+  "text": {
+   "en": "Which clubs contest Clássico da Saudade?",
+   "pt-BR": "Quais clubes disputam o Clássico da Saudade?",
+   "es": "¿Qué clubes disputan el Clássico da Saudade?",
+   "de": "Welche Vereine spielen im Clássico da Saudade?",
+   "fr": "Quels clubs disputent le Clássico da Saudade ?",
+   "it": "Quali club disputano il Clássico da Saudade?",
+   "ar": "أي فريقين يخوضان كلاسيكو الحنين؟",
+   "zh-Hant": "哪兩支球會在「懷舊德比」（Clássico da Saudade）交手？"
+  },
+  "options": {
+   "en": [
+    "Palmeiras + Santos",
+    "Corinthians + Santos",
+    "São Paulo + Corinthians",
+    "Ceará + Fortaleza"
+   ],
+   "pt-BR": [
+    "Palmeiras + Santos",
+    "Corinthians + Santos",
+    "São Paulo + Corinthians",
+    "Ceará + Fortaleza"
+   ],
+   "es": [
+    "Palmeiras + Santos",
+    "Corinthians + Santos",
+    "São Paulo + Corinthians",
+    "Ceará + Fortaleza"
+   ],
+   "de": [
+    "Palmeiras + Santos",
+    "Corinthians + Santos",
+    "São Paulo + Corinthians",
+    "Ceará + Fortaleza"
+   ],
+   "fr": [
+    "Palmeiras + Santos",
+    "Corinthians + Santos",
+    "São Paulo + Corinthians",
+    "Ceará + Fortaleza"
+   ],
+   "it": [
+    "Palmeiras + Santos",
+    "Corinthians + Santos",
+    "São Paulo + Corinthians",
+    "Ceará + Fortaleza"
+   ],
+   "ar": [
+    "بالميراس وسانتوس",
+    "كورينثيانز وسانتوس",
+    "ساو باولو وكورينثيانز",
+    "سيارا وفورتاليزا"
+   ],
+   "zh-Hant": [
+    "帕爾梅拉斯 與 桑托斯",
+    "科林蒂安 與 桑托斯",
+    "聖保羅 與 科林蒂安",
+    "塞阿拉 與 福塔萊薩"
+   ]
+  },
+  "source": "derby",
+  "answer": 0
+ },
+ {
+  "id": "derbies11",
+  "cat": "derbies",
+  "text": {
+   "en": "Which city hosts Gre-Nal?",
+   "pt-BR": "Em qual cidade acontece o Gre-Nal?",
+   "es": "¿Qué ciudad alberga el Gre-Nal?",
+   "de": "In welcher Stadt findet das Gre-Nal statt?",
+   "fr": "Dans quelle ville se joue le Gre-Nal ?",
+   "it": "Quale città ospita il Gre-Nal?",
+   "ar": "في أي مدينة يُقام ديربي غري–نال؟",
+   "zh-Hant": "格雷–納爾德比（Gre-Nal）在哪座城市舉行？"
+  },
+  "options": {
+   "en": [
+    "Porto Alegre",
+    "São Paulo",
+    "Rio de Janeiro",
+    "Recife"
+   ],
+   "pt-BR": [
+    "Porto Alegre",
+    "São Paulo",
+    "Rio de Janeiro",
+    "Recife"
+   ],
+   "es": [
+    "Porto Alegre",
+    "São Paulo",
+    "Rio de Janeiro",
+    "Recife"
+   ],
+   "de": [
+    "Porto Alegre",
+    "São Paulo",
+    "Rio de Janeiro",
+    "Recife"
+   ],
+   "fr": [
+    "Porto Alegre",
+    "São Paulo",
+    "Rio de Janeiro",
+    "Recife"
+   ],
+   "it": [
+    "Porto Alegre",
+    "São Paulo",
+    "Rio de Janeiro",
+    "Recife"
+   ],
+   "ar": [
+    "بورتو أليغري",
+    "ساو باولو",
+    "ريو دي جانيرو",
+    "ريسيفي"
+   ],
+   "zh-Hant": [
+    "阿雷格里港",
+    "聖保羅",
+    "里約熱內盧",
+    "勒西菲"
+   ]
+  },
+  "source": "derby",
+  "answer": 0
+ },
+ {
+  "id": "derbies12",
+  "cat": "derbies",
+  "text": {
+   "en": "Which city hosts Fla-Flu?",
+   "pt-BR": "Em qual cidade acontece o Fla-Flu?",
+   "es": "¿Qué ciudad alberga el Fla-Flu?",
+   "de": "In welcher Stadt findet das Fla-Flu statt?",
+   "fr": "Dans quelle ville se joue le Fla-Flu ?",
+   "it": "Quale città ospita il Fla-Flu?",
+   "ar": "في أي مدينة يُقام ديربي فلا–فلو؟",
+   "zh-Hant": "弗拉–弗魯德比（Fla-Flu）在哪座城市舉行？"
+  },
+  "options": {
+   "en": [
+    "Rio de Janeiro",
+    "Santos",
+    "Porto Alegre",
+    "Salvador"
+   ],
+   "pt-BR": [
+    "Rio de Janeiro",
+    "Santos",
+    "Porto Alegre",
+    "Salvador"
+   ],
+   "es": [
+    "Rio de Janeiro",
+    "Santos",
+    "Porto Alegre",
+    "Salvador"
+   ],
+   "de": [
+    "Rio de Janeiro",
+    "Santos",
+    "Porto Alegre",
+    "Salvador"
+   ],
+   "fr": [
+    "Rio de Janeiro",
+    "Santos",
+    "Porto Alegre",
+    "Salvador"
+   ],
+   "it": [
+    "Rio de Janeiro",
+    "Santos",
+    "Porto Alegre",
+    "Salvador"
+   ],
+   "ar": [
+    "ريو دي جانيرو",
+    "سانتوس",
+    "بورتو أليغري",
+    "سالفادور"
+   ],
+   "zh-Hant": [
+    "里約熱內盧",
+    "桑托斯",
+    "阿雷格里港",
+    "薩爾瓦多"
+   ]
+  },
+  "source": "derby",
+  "answer": 0
+ }
+]

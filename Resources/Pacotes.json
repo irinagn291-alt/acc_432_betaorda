@@ -1,0 +1,52 @@
+[
+ {
+  "id": "paulista",
+  "name": {
+   "en": "São Paulo classics",
+   "pt-BR": "Clássicos paulistas",
+   "es": "Clásicos de São Paulo",
+   "de": "Derbys aus São Paulo",
+   "fr": "Classiques de São Paulo",
+   "it": "Derby di São Paulo",
+   "ar": "كلاسيكيات ساو باولو",
+   "zh-Hant": "聖保羅經典對決"
+  },
+  "ids": [
+   "derbies03",
+   "derbies08",
+   "derbies09",
+   "derbies10",
+   "clubs01",
+   "clubs02",
+   "clubs06",
+   "clubs07",
+   "clubs11",
+   "clubs12"
+  ]
+ },
+ {
+  "id": "rio-brasil",
+  "name": {
+   "en": "Rio & Brazil classics",
+   "pt-BR": "Rio e Seleção",
+   "es": "Río y Brasil",
+   "de": "Rio und Brasilien",
+   "fr": "Rio et Brésil",
+   "it": "Rio e Brasile",
+   "ar": "كلاسيكيات ريو والبرازيل",
+   "zh-Hant": "里約與巴西經典對決"
+  },
+  "ids": [
+   "derbies01",
+   "derbies04",
+   "derbies12",
+   "clubs08",
+   "legends03",
+   "legends04",
+   "legends05",
+   "national03",
+   "national04",
+   "national10"
+  ]
+ }
+]

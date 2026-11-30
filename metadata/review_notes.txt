@@ -1,0 +1,1 @@
+Open a football passing puzzle and try to solve it. Start a timed quiz and check the timer while answering. Open a local duel and play a round. Open the seasonal scoreboard and check that it displays the season’s scores. The brief does not specify app permissions or integrations.

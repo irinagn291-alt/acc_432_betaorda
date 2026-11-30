@@ -1,0 +1,1 @@
+soccer,passing,puzzles,timed,quizzes,local,duels,season,scoreboard

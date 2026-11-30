@@ -1,0 +1,26 @@
+{
+  "touchline-club": {
+    "headline": "Enter the clubhouse"
+  },
+  "passing-lanes": {
+    "headline": "Find the pass"
+  },
+  "match-quiz": {
+    "headline": "Read the game"
+  },
+  "final-whistle": {
+    "headline": "Review your match"
+  },
+  "training-ground": {
+    "headline": "Train across 72 pitches"
+  },
+  "trophy-room": {
+    "headline": "Collect training trophies"
+  },
+  "local-derby": {
+    "headline": "Challenge a friend"
+  },
+  "season-table": {
+    "headline": "Track your season"
+  }
+}
