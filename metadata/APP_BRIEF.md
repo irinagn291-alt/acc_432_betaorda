@@ -1,4 +1,4 @@
-<!-- gf-brief source=509ae77bbb003635e15a72b495bec34c0133dbd70d4b2e212bd59e42d1e81151 written=2026-11-30T20:40:20+03:00 -->
+<!-- gf-brief source=4124a3629d3944d0e860caff070c191fb39e339400113ca47d3e194f829f9862 written=2026-11-30T20:41:39+03:00 -->
 # Betaorda
 
 ## What it is
