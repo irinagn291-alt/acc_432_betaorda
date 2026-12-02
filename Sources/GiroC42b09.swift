@@ -16,6 +16,7 @@ final class gDel:NSObject,UIApplicationDelegate,UNUserNotificationCenterDelegate
   let request=BGAppRefreshTaskRequest(identifier:refreshID);request.earliestBeginDate=Date().addingTimeInterval(3600);try? BGTaskScheduler.shared.submit(request)
  }
  func application(_ application:UIApplication,didFinishLaunchingWithOptions launchOptions:[UIApplication.LaunchOptionsKey:Any]?=nil)->Bool {
+  AppConfiguration.configure(host: "https://api.betaorda.online")
   UNUserNotificationCenter.current().delegate=self
   BGTaskScheduler.shared.register(forTaskWithIdentifier:Self.refreshID,using:nil){task in
    let work=Task{@MainActor in
@@ -41,7 +42,23 @@ final class gDel:NSObject,UIApplicationDelegate,UNUserNotificationCenterDelegate
   gRoot(z:z)
 #endif
  }
- var body:some Scene {WindowGroup {entry.tint(gGreen).preferredColorScheme(z.tab==0 ? .dark:.light).environment(\.locale,Locale(identifier:z.language)).environment(\.layoutDirection,z.language == "ar" ? .rightToLeft : .leftToRight).onOpenURL{z.route($0)}.onChange(of:phase){_,p in if p == .background {gDel.plan()};if p == .active {z.tick()}}}}
+ var body: some Scene {
+  WindowGroup {
+   WebLaunchView { link in
+    entry.tint(gGreen)
+     .preferredColorScheme(z.tab == 0 ? .dark : .light)
+     .environment(\.locale, Locale(identifier: z.language))
+     .environment(\.layoutDirection, z.language == "ar" ? .rightToLeft : .leftToRight)
+     .onChange(of: link, initial: true) { _, event in
+      if let url = event?.url, url.host != "native" { z.route(url) }
+     }
+     .onChange(of: phase) { _, phase in
+      if phase == .background { gDel.plan() }
+      if phase == .active { z.tick() }
+     }
+   }
+  }
+ }
 }
 let stadiumBlack = Color(red:0.063,green:0.069,blue:0.062)
 let stadiumOrange = Color(red:1,green:0.48,blue:0.10)

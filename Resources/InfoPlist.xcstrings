@@ -1,59 +1,107 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "CFBundleDisplayName": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betaorda"
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betaorda"
           }
         },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betaorda"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betaorda"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betaorda"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betaorda"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betaorda"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betaorda"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betaorda"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betaorda"
           }
         },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betaorda"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betaorda"
           }
         },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betaorda"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betaorda"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Betaorda"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Betaorda"
+          }
+        }
+      }
+    },
+    "CFBundleName" : {
+      "comment" : "Bundle name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Betaorda"
+          }
+        }
+      }
+    },
+    "NSCameraUsageDescription" : {
+      "comment" : "Privacy - Camera Usage Description",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Use the camera to take a photo or video to attach to a form."
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription" : {
+      "comment" : "Privacy - Microphone Usage Description",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Use the microphone to record sound in a video you attach to a form."
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryUsageDescription" : {
+      "comment" : "Privacy - Photo Library Usage Description",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Choose photos or videos from your library to attach to a form."
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }

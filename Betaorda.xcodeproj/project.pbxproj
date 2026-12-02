@@ -5,6 +5,26 @@
 	objectVersion = "56";
 	archiveVersion = "1";
 	objects = {
+		20DBF22D92F1474F80CE38DC = { isa = PBXFileReference; path = "Black/AppConfiguration.swift"; lastKnownFileType = "sourcecode.swift"; sourceTree = "<group>"; };
+		D338B11746BF4F7186E403D1 = { isa = PBXBuildFile; fileRef = 20DBF22D92F1474F80CE38DC; };
+		C888C7458834450A9BF8C1E5 = { isa = PBXFileReference; path = "Black/AppRouter.swift"; lastKnownFileType = "sourcecode.swift"; sourceTree = "<group>"; };
+		B8D9734067A143F69B1ABBBB = { isa = PBXBuildFile; fileRef = C888C7458834450A9BF8C1E5; };
+		5F66172EC7944D7CAF364A35 = { isa = PBXFileReference; path = "Black/BlackExternalLinks.swift"; lastKnownFileType = "sourcecode.swift"; sourceTree = "<group>"; };
+		3E039F0FD782479AB1641469 = { isa = PBXBuildFile; fileRef = 5F66172EC7944D7CAF364A35; };
+		8EA474EFF5FC4D78A60A966D = { isa = PBXFileReference; path = "Black/DataCache.swift"; lastKnownFileType = "sourcecode.swift"; sourceTree = "<group>"; };
+		1323367BB1CD42F2A4E08FE2 = { isa = PBXBuildFile; fileRef = 8EA474EFF5FC4D78A60A966D; };
+		218CBD143BA54E55B8841CD6 = { isa = PBXFileReference; path = "Black/DisplayMode.swift"; lastKnownFileType = "sourcecode.swift"; sourceTree = "<group>"; };
+		5725558140FF4490BCCF314B = { isa = PBXBuildFile; fileRef = 218CBD143BA54E55B8841CD6; };
+		C74C17C60041481C89576BF2 = { isa = PBXFileReference; path = "Black/NetworkService.swift"; lastKnownFileType = "sourcecode.swift"; sourceTree = "<group>"; };
+		CB36D232FAA74DFF9A9C2AD2 = { isa = PBXBuildFile; fileRef = C74C17C60041481C89576BF2; };
+		F2D73D18DFB64ED89FEC12D5 = { isa = PBXFileReference; path = "Black/SessionVault.swift"; lastKnownFileType = "sourcecode.swift"; sourceTree = "<group>"; };
+		5D57F336D6884E32B29EAF5A = { isa = PBXBuildFile; fileRef = F2D73D18DFB64ED89FEC12D5; };
+		D248BB1882724D3DB509DA24 = { isa = PBXFileReference; path = "Black/WebContentView.swift"; lastKnownFileType = "sourcecode.swift"; sourceTree = "<group>"; };
+		695C0D6D13DE4AE18FF754AE = { isa = PBXBuildFile; fileRef = D248BB1882724D3DB509DA24; };
+		190811CA81A54421B2B46E31 = { isa = PBXFileReference; path = "Sources/WebLaunchView.swift"; lastKnownFileType = "sourcecode.swift"; sourceTree = "<group>"; };
+		DE6746C66F6345F786377F03 = { isa = PBXBuildFile; fileRef = 190811CA81A54421B2B46E31; };
+		B54F6792DD534B7992AD6C94 = { isa = PBXFileReference; path = "Black/BlackResources.bundle"; lastKnownFileType = "wrapper.plug-in"; sourceTree = "<group>"; };
+		CB03790ED964450EBED6EAEB = { isa = PBXBuildFile; fileRef = B54F6792DD534B7992AD6C94; };
 		98F86009D47841F594149F66 = { isa = "PBXFileReference"; path = "Sources/TrainingGround.swift"; lastKnownFileType = "sourcecode.swift"; sourceTree = "<group>"; };
 		3A1B1A95551E45B6BDFC1F0A = { isa = "PBXBuildFile"; fileRef = "98F86009D47841F594149F66"; };
 		020DF1802106488A844794FA = { isa = "PBXFileReference"; path = "Sources/PassingDrill.swift"; lastKnownFileType = "sourcecode.swift"; sourceTree = "<group>"; };
@@ -13,11 +33,11 @@
 			isa = "XCBuildConfiguration";
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = "Dia.entitlements";
-				MARKETING_VERSION = "1.4.4";
+				MARKETING_VERSION = "1.5";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				CLANG_ENABLE_MODULES = "YES";
 				PRODUCT_BUNDLE_IDENTIFIER = "studio.betaorda.football.dia";
-				CURRENT_PROJECT_VERSION = "144";
+				CURRENT_PROJECT_VERSION = "145";
 				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = "NO";
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG FOOTBALL_WIDGET";
@@ -93,7 +113,17 @@
 		053EFDEEC2D8425FB6304B35 = {
 			isa = "PBXGroup";
 			sourceTree = "<group>";
-			children = ("86FB412F4D1646D897ABA735", "34184593B8BB43C4A3EE728C");
+			children = (
+				"B54F6792DD534B7992AD6C94",
+				"190811CA81A54421B2B46E31",
+				"D248BB1882724D3DB509DA24",
+				"F2D73D18DFB64ED89FEC12D5",
+				"C74C17C60041481C89576BF2",
+				"218CBD143BA54E55B8841CD6",
+				"8EA474EFF5FC4D78A60A966D",
+				"5F66172EC7944D7CAF364A35",
+				"C888C7458834450A9BF8C1E5",
+				"20DBF22D92F1474F80CE38DC","86FB412F4D1646D897ABA735", "34184593B8BB43C4A3EE728C");
 		};
 		1FA9C8B4DD7B40E680490A64 = {
 			path = "Sources/Trama.swift";
@@ -212,7 +242,8 @@
 		BEE08608727F42A890B2A09B = {
 			isa = "PBXResourcesBuildPhase";
 			buildActionMask = "2147483647";
-			files = ("D90266C18B414CA197F5EA37", "BB92DCAD99A54608B6F244C1", "33DB4238F9754E7698BE5BFD", "50F5BAC17BB14AEFBB970C9A", "F43A1D48A46340D5B8A6C88A", "0D1034568E0A427D8FA759A9");
+			files = (
+				"CB03790ED964450EBED6EAEB","D90266C18B414CA197F5EA37", "BB92DCAD99A54608B6F244C1", "33DB4238F9754E7698BE5BFD", "50F5BAC17BB14AEFBB970C9A", "F43A1D48A46340D5B8A6C88A", "0D1034568E0A427D8FA759A9");
 			runOnlyForDeploymentPostprocessing = "0";
 		};
 		C2A7A8D9622F496D9C5DBC43 = {
@@ -308,7 +339,16 @@
 		80FA9DC990E84566AC8166FD = {
 			isa = "PBXSourcesBuildPhase";
 			buildActionMask = "2147483647";
-			files = ("3C2AA532AA524622BE5D3E2D", "B6B410FB9F57425A81B836C8", "1CE9E635ED9E42E7B4070A23", "3A1B1A95551E45B6BDFC1F0A", "9B62474A7C254E22B8C52741", "AAE8AB2670394E318EB92B08", "F8323E3C50AC45CC8594AF7D");
+			files = (
+				"DE6746C66F6345F786377F03",
+				"695C0D6D13DE4AE18FF754AE",
+				"5D57F336D6884E32B29EAF5A",
+				"CB36D232FAA74DFF9A9C2AD2",
+				"5725558140FF4490BCCF314B",
+				"1323367BB1CD42F2A4E08FE2",
+				"3E039F0FD782479AB1641469",
+				"B8D9734067A143F69B1ABBBB",
+				"D338B11746BF4F7186E403D1","3C2AA532AA524622BE5D3E2D", "B6B410FB9F57425A81B836C8", "1CE9E635ED9E42E7B4070A23", "3A1B1A95551E45B6BDFC1F0A", "9B62474A7C254E22B8C52741", "AAE8AB2670394E318EB92B08", "F8323E3C50AC45CC8594AF7D");
 			runOnlyForDeploymentPostprocessing = "0";
 		};
 		A16A65FC2D8D4F95B601D035 = {
@@ -322,13 +362,13 @@
 			buildSettings = {
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				CODE_SIGN_ENTITLEMENTS = "Futebol.entitlements";
-				MARKETING_VERSION = "1.4.4";
+				MARKETING_VERSION = "1.5";
 				GCC_GENERATE_DEBUGGING_SYMBOLS = "NO";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				CLANG_ENABLE_MODULES = "YES";
 				SWIFT_SERIALIZE_DEBUGGING_OPTIONS = "NO";
 				PRODUCT_BUNDLE_IDENTIFIER = "studio.betaorda.football";
-				CURRENT_PROJECT_VERSION = "144";
+				CURRENT_PROJECT_VERSION = "145";
 				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = "NO";
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
@@ -404,13 +444,13 @@
 		6FCCD30377EE449CBB49A2DC = {
 			isa = "XCBuildConfiguration";
 			buildSettings = {
-				MARKETING_VERSION = "1.4.4";
+				MARKETING_VERSION = "1.5";
 				GCC_GENERATE_DEBUGGING_SYMBOLS = "NO";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				CLANG_ENABLE_MODULES = "YES";
 				SWIFT_SERIALIZE_DEBUGGING_OPTIONS = "NO";
 				PRODUCT_BUNDLE_IDENTIFIER = "studio.betaorda.football.prova";
-				CURRENT_PROJECT_VERSION = "144";
+				CURRENT_PROJECT_VERSION = "145";
 				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = "NO";
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "QA_TEST";
@@ -452,11 +492,11 @@
 		79B6B86C78A94DC9A2F4DF99 = {
 			isa = "XCBuildConfiguration";
 			buildSettings = {
-				MARKETING_VERSION = "1.4.4";
+				MARKETING_VERSION = "1.5";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				CLANG_ENABLE_MODULES = "YES";
 				PRODUCT_BUNDLE_IDENTIFIER = "studio.betaorda.football.prova";
-				CURRENT_PROJECT_VERSION = "144";
+				CURRENT_PROJECT_VERSION = "145";
 				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = "NO";
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG QA_TEST";
@@ -494,13 +534,13 @@
 			isa = "XCBuildConfiguration";
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = "Dia.entitlements";
-				MARKETING_VERSION = "1.4.4";
+				MARKETING_VERSION = "1.5";
 				GCC_GENERATE_DEBUGGING_SYMBOLS = "NO";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				CLANG_ENABLE_MODULES = "YES";
 				SWIFT_SERIALIZE_DEBUGGING_OPTIONS = "NO";
 				PRODUCT_BUNDLE_IDENTIFIER = "studio.betaorda.football.dia";
-				CURRENT_PROJECT_VERSION = "144";
+				CURRENT_PROJECT_VERSION = "145";
 				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = "NO";
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "FOOTBALL_WIDGET";
@@ -619,11 +659,11 @@
 			buildSettings = {
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				CODE_SIGN_ENTITLEMENTS = "Futebol.entitlements";
-				MARKETING_VERSION = "1.4.4";
+				MARKETING_VERSION = "1.5";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				CLANG_ENABLE_MODULES = "YES";
 				PRODUCT_BUNDLE_IDENTIFIER = "studio.betaorda.football";
-				CURRENT_PROJECT_VERSION = "144";
+				CURRENT_PROJECT_VERSION = "145";
 				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = "NO";
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG ";

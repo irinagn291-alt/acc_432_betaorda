@@ -1,1 +1,5 @@
-Open a football passing puzzle and try to solve it. Start a timed quiz and check the timer while answering. Open a local duel and play a round. Open the seasonal scoreboard and check that it displays the season’s scores. The brief does not specify app permissions or integrations.
+From Play, open Training Ground and choose the first drill. Tap an outlined teammate in the ball’s row or column and continue to the player marked with the chequered flag. Undo and Restart are available during a drill. Return to Training Ground and open the trophy button to inspect progress.
+
+From Play, choose a football category and start a round. Each of the ten questions has a twenty-second timer. Complete the round to see the result, then open Standings to inspect local scores and round history. Duels offers same-device play: complete the first player's turn, hand over the device and complete the second turn.
+
+The training and local quiz walkthroughs use the included content and require no account. In Settings, reminders are optional and request notification permission when enabled. Question updates can use the network. The interface language can also be changed in Settings.
